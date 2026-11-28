@@ -7,7 +7,7 @@
     "underEvaluation_3_4_days": 0,
     "followUpEligible_5plus_days": 223
   },
-  "lastUpdated": "2026-11-28T07:26:49.296Z",
+  "lastUpdated": "2026-11-28T07:48:35.792Z",
   "emailsList": [
     {
       "type": "Cold Email",
@@ -620,7 +620,7 @@
       "company": "Tata Consultancy Services (TCS)",
       "title": "Global Head - Enterprise Digital Operations",
       "dispatchedAt": "2026-11-16T07:26:51.531Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -631,7 +631,7 @@
       "company": "Freshworks",
       "title": "Director - Global Program Management",
       "dispatchedAt": "2026-11-16T07:27:45.481Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -642,7 +642,7 @@
       "company": "Tata Consultancy Services (TCS)",
       "title": "Head of Leadership Hiring - India",
       "dispatchedAt": "2026-11-16T07:28:26.322Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -653,7 +653,7 @@
       "company": "Wipro Limited",
       "title": "President & Global Head - Strategic Engagements",
       "dispatchedAt": "2026-11-16T07:28:53.325Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -664,7 +664,7 @@
       "company": "Wipro Limited",
       "title": "Chief Human Resources Officer & Head TA",
       "dispatchedAt": "2026-11-16T07:29:12.114Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -675,7 +675,7 @@
       "company": "Cognizant",
       "title": "Executive Vice President - Global Transformation",
       "dispatchedAt": "2026-11-16T07:29:29.573Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -686,7 +686,7 @@
       "company": "Cognizant India",
       "title": "Vice President - Talent Acquisition",
       "dispatchedAt": "2026-11-16T07:29:57.803Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -697,7 +697,7 @@
       "company": "LTIMindtree",
       "title": "President & Executive Board Member",
       "dispatchedAt": "2026-11-16T07:30:28.499Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -708,7 +708,7 @@
       "company": "LTIMindtree",
       "title": "Head of Global Talent Acquisition",
       "dispatchedAt": "2026-11-16T07:30:46.934Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -719,7 +719,7 @@
       "company": "HCLTech",
       "title": "Corporate Vice President & Global Head",
       "dispatchedAt": "2026-11-16T07:31:03.385Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -730,7 +730,7 @@
       "company": "Tech Mahindra",
       "title": "President - Enterprise Business & Transformation",
       "dispatchedAt": "2026-11-16T07:35:36.430Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -741,7 +741,7 @@
       "company": "Genpact",
       "title": "Chief Human Resources Officer & Country Manager",
       "dispatchedAt": "2026-11-16T07:35:56.516Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -752,7 +752,7 @@
       "company": "EXL Service",
       "title": "Executive Vice President & Global CHRO",
       "dispatchedAt": "2026-11-16T07:36:21.056Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -763,7 +763,7 @@
       "company": "Tesco Bengaluru",
       "title": "Head of Technology Delivery & Transformation",
       "dispatchedAt": "2026-11-16T07:36:45.031Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -774,7 +774,7 @@
       "company": "Tesco Bengaluru",
       "title": "Head of Talent Acquisition India",
       "dispatchedAt": "2026-11-16T07:37:11.150Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -785,7 +785,7 @@
       "company": "Shell Technology Centre",
       "title": "General Manager - Digital Solutions & Program Delivery",
       "dispatchedAt": "2026-11-16T07:37:32.303Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -796,7 +796,7 @@
       "company": "Shell India",
       "title": "Talent Acquisition Lead - Executive Hiring",
       "dispatchedAt": "2026-11-16T07:37:54.461Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -807,7 +807,7 @@
       "company": "Boeing India",
       "title": "Director - Global Operations & Engineering Delivery",
       "dispatchedAt": "2026-11-16T07:38:12.828Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -818,7 +818,7 @@
       "company": "Philips Innovation Campus",
       "title": "Senior Director - Digital Platforms & Program Governance",
       "dispatchedAt": "2026-11-16T07:43:04.609Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -829,7 +829,7 @@
       "company": "Philips India",
       "title": "Lead Talent Acquisition Partner",
       "dispatchedAt": "2026-11-16T07:43:24.414Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -840,7 +840,7 @@
       "company": "Schneider Electric",
       "title": "Vice President - Digital Transformation & IT Delivery",
       "dispatchedAt": "2026-11-16T07:43:42.897Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -851,7 +851,7 @@
       "company": "Siemens Technology India",
       "title": "Head of Enterprise Transformation",
       "dispatchedAt": "2026-11-16T07:44:04.329Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -862,7 +862,7 @@
       "company": "ABB India",
       "title": "Country Head - Digital Operations & Systems Delivery",
       "dispatchedAt": "2026-11-16T07:44:27.658Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -873,7 +873,7 @@
       "company": "Intuit India",
       "title": "Director - Program Management & Operations",
       "dispatchedAt": "2026-11-16T07:44:46.019Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -884,7 +884,7 @@
       "company": "Intuit India",
       "title": "Senior Talent Acquisition Manager",
       "dispatchedAt": "2026-11-16T07:45:03.476Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -895,7 +895,7 @@
       "company": "Adobe India",
       "title": "Senior Director - Customer Operations & Transformation",
       "dispatchedAt": "2026-11-16T07:45:20.092Z",
-      "daysElapsed": 11,
+      "daysElapsed": 12,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
