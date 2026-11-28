@@ -1,92 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 593,
-  "totalVerifiedInHistory": 593,
+  "applicationsSubmitted": 602,
+  "totalVerifiedInHistory": 602,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 64,
+    "iimjobs": 73,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 39,
     "indeed": 12
   },
   "appliedRolesList": [
-    {
-      "company": "Writer",
-      "title": "AI transformation lead (West)",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/WRITER/f27740ea-19f4-4166-8ed3-4d7bb9a870ba",
-      "time": "2026-11-19T03:54:20.082Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Program Manager - Field CTOs - EMEA",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/6146f09d-285d-4538-be40-e1f3ffcdecd2",
-      "time": "2026-11-19T03:54:50.010Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Account Director, Large Enterprise",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/ea738090-a7e0-41bd-b619-afeff9fd18e0",
-      "time": "2026-11-19T03:58:52.053Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Account Director, Cyber",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/e8cb6c67-0b73-4be8-a35c-775c99c1c638",
-      "time": "2026-11-19T03:59:55.770Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Account Director, Financial Services Industry - Japan",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/570df8ac-dacb-4686-b59c-ef48eed0580c",
-      "time": "2026-11-19T04:10:00.757Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Strategy & Operations Programs, Support",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/9747412d-a23d-48ba-bddd-ad1247c360f5",
-      "time": "2026-11-19T04:10:22.994Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Perplexity",
-      "title": "Member of Technical Staff (TPM, Inference)",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/Perplexity/0c5d5a82-bfed-4786-b411-79073979af07",
-      "time": "2026-11-19T04:10:37.882Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Mastercard",
-      "title": "Senior Program Manager",
-      "portal": "direct_portal_workday",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/jobs?q=program+manager",
-      "time": "2026-11-19T04:11:39.763Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Account Director, Digital Natives",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/d085d2ec-0256-4ecf-b493-81ea34942e51",
-      "time": "2026-11-19T04:12:05.975Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Openai",
       "title": "Account Director, Public Sector - Tokyo",
@@ -4014,10 +3942,82 @@
       "url": "https://secure.indeed.com/auth?co=IN&hl=en_IN&continue=https%3A%2F%2Fin.indeed.com%2Fjobs%3Fq%3DSenior%2520Operations%2520Manager%26l%3DBengaluru%2C%2520Karnataka%26sc%3D0kf%253Aattr%28DSQF7%29%253B%26radius%3D25%26start%3D10%26pp%3DgQAPAAABoiEzXNcAAAACaDJxdAAIAQAA8MedougAAA&branding=page-two-signin&jsContinue=https%3A%2F%2Fin.indeed.com%2Fonboarding%3Fco%3DIN%26hl%3Den_IN%26from%3Dpage-two-signin%26continue%3Dhttps%253A%252F%252Fin.indeed.com%252Fjobs%253Fq%253DSenior%252520Operations%252520Manager%2526l%253DBengaluru%252C%252520Karnataka%2526sc%253D0kf%25253Aattr%2528DSQF7%2529%25253B%2526radius%253D25%2526start%253D10%2526pp%253DgQAPAAABoiEzXNcAAAACaDJxdAAIAQAA8MedougAAA&from=page-two-signin",
       "time": "2026-11-28T10:38:00.307Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Perfetti Van Melle - Senior Manager - Operational Excellence",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/perfetti-van-melle-senior-manager-operational-excellence-1733894?ref=sp_br&jobPos=2",
+      "time": "2026-11-28T11:01:48.136Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Sodexo - Head - Strategic Initiatives - Operational Excellence - GBS India",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/sodexo-head-strategic-initiatives-operational-excellence-gbs-india-1730031?ref=sp_br&jobPos=3",
+      "time": "2026-11-28T11:01:57.419Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Head - Operational Excellence - Food/Agro Processing",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/head-operational-excellence-food-agro-processing-1745117?ref=sp&jobPos=4",
+      "time": "2026-11-28T11:02:06.659Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Lead - Operational Excellence",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/lead-operational-excellence-1734386?ref=sp&jobPos=5",
+      "time": "2026-11-28T11:02:15.967Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Assistant General Manager - Operational Excellence - Pharmaceuticals",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/assistant-general-manager-operational-excellence-pharmaceuticals-1734514?ref=sp&jobPos=6",
+      "time": "2026-11-28T11:02:25.213Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Western Union - Senior Manager - Settlement Operations",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/western-union-senior-manager-settlement-operations-1746865?ref=sp_br_prm&jobPos=1",
+      "time": "2026-11-28T11:02:38.301Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "AB InBev - Senior Manager - Creative Strategy & Operations",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/ab-inbev-senior-manager-creative-strategy-and-operations-1747426?ref=sp_br_prm&jobPos=3",
+      "time": "2026-11-28T11:02:47.378Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Western Union - Senior Manager - Accounting & Financial Operations - CA",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/western-union-senior-manager-accounting-and-financial-operations-ca-1747349?ref=sp_br_prm&jobPos=4",
+      "time": "2026-11-28T11:02:56.452Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Amazon - Senior Manager - Easy Ship Operations",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/amazon-senior-manager-easy-ship-operations-1748376?ref=sp_br&jobPos=6",
+      "time": "2026-11-28T11:03:05.743Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-28T10:38:00.335Z",
-  "lastUpdated": "28/11/2026, 4:08:00 pm",
+  "lastSyncedAt": "2026-11-28T11:03:05.755Z",
+  "lastUpdated": "28/11/2026, 4:33:05 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
