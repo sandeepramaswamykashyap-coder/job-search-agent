@@ -1,36 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 669,
-  "totalVerifiedInHistory": 669,
+  "applicationsSubmitted": 671,
+  "totalVerifiedInHistory": 671,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 138,
+    "iimjobs": 140,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 39,
     "indeed": 14
   },
   "appliedRolesList": [
-    {
-      "company": "Openai",
-      "title": "Director of Events Management",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/924f6258-65b1-4292-8799-a7c55ea3b618",
-      "time": "2026-11-19T04:44:38.578Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Director of Events Management",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/openai/924f6258-65b1-4292-8799-a7c55ea3b618",
-      "time": "2026-11-19T04:44:39.865Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Openai",
       "title": "Strategy & Operations Lead, France",
@@ -4014,10 +3998,26 @@
       "url": "https://www.iimjobs.com/j/manager-senior-manager-agm-dgm-business-finance-manager-financial-planning-and-analysis-bpo-ites-kpo-1747331?ref=sp&jobPos=13",
       "time": "2026-11-28T17:17:56.654Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Manager/Senior Manager - Transfer Pricing - CA",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/manager-senior-manager-transfer-pricing-ca-1746550?ref=sp&jobPos=18",
+      "time": "2026-11-28T17:54:45.196Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "QA Automation Head - Trade Finance Solutions",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/qa-automation-head-trade-finance-solutions-1747221?ref=sp&jobPos=2",
+      "time": "2026-11-28T17:54:59.128Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-28T17:17:56.674Z",
-  "lastUpdated": "28/11/2026, 10:47:56 pm",
+  "lastSyncedAt": "2026-11-28T17:54:59.137Z",
+  "lastUpdated": "28/11/2026, 11:24:59 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
