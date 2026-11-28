@@ -1,76 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 628,
-  "totalVerifiedInHistory": 628,
+  "applicationsSubmitted": 635,
+  "totalVerifiedInHistory": 635,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 98,
+    "iimjobs": 105,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 39,
     "indeed": 13
   },
   "appliedRolesList": [
-    {
-      "company": "Openai",
-      "title": "Strategy & Operations Lead — SEA & ANZ",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/b1a5980d-1c52-4af5-8596-5951b584ca37",
-      "time": "2026-11-19T04:24:09.032Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Account Director, Large Enterprise (FSI)",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/10208545-58dd-4cdb-91e1-69b1c2cabe3c",
-      "time": "2026-11-19T04:25:03.315Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Federal Account Director, Intelligence Community",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/fd5522f1-8e39-4d60-8b8a-34fae61104cb",
-      "time": "2026-11-19T04:25:51.589Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Partner Director, McKinsey Alliance",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/28c96920-a412-47c0-88f8-342790d779ff",
-      "time": "2026-11-19T04:26:19.588Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Supply Chain Program Manager (SCPM) - AI Infrastructure",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/c3458423-2cd6-40c0-bb5d-a5c3726a1d08",
-      "time": "2026-11-19T04:26:57.939Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Cyber Operations Lead, Critical Harm Operations",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/60089c12-762c-4369-9a7c-94f8959343a3",
-      "time": "2026-11-19T04:28:11.320Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Cyber AI Partner Director, Americas",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/1ae6ff7f-5c0a-42cd-8231-00e69b39b02a",
-      "time": "2026-11-19T04:28:58.396Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Openai",
       "title": "Cyber AI Partner Director, Americas",
@@ -4014,10 +3958,66 @@
       "url": "https://www.iimjobs.com/j/material-depot-program-manager-retail-1748574?ref=sp_br&jobPos=7",
       "time": "2026-11-28T12:55:59.909Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "HMD Global - Product Program Manager",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/hmd-global-product-program-manager-1747722?ref=sp_br&jobPos=8",
+      "time": "2026-11-28T13:33:14.539Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Mindtickle - Program Manager",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/mindtickle-program-manager-1745532?ref=sp_br&jobPos=9",
+      "time": "2026-11-28T13:33:23.786Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "UST - Technical Program Manager - ERP/HRTech",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/ust-technical-program-manager-erp-hrtech-1744490?ref=sp_br&jobPos=11",
+      "time": "2026-11-28T13:33:32.854Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Meesho - Assistant Program Manager - Community",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/meesho-assistant-program-manager-community-1748442?ref=sp_br&jobPos=12",
+      "time": "2026-11-28T13:33:42.053Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Shiprocket - Program Manager - Operations & Strategy",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/shiprocket-program-manager-operations-and-strategy-1748508?ref=sp_br&jobPos=13",
+      "time": "2026-11-28T13:33:51.284Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Meesho - Assistant Program Manager - Growth - Kirana Club",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/meesho-assistant-program-manager-growth-kirana-club-1748445?ref=sp_br&jobPos=14",
+      "time": "2026-11-28T13:34:00.527Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Meesho - Assistant Program Manager - Catalog - Kirana Club",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/meesho-assistant-program-manager-catalog-kirana-club-1748443?ref=sp_br&jobPos=15",
+      "time": "2026-11-28T13:34:09.760Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-28T12:55:59.922Z",
-  "lastUpdated": "28/11/2026, 6:25:59 pm",
+  "lastSyncedAt": "2026-11-28T13:34:09.778Z",
+  "lastUpdated": "28/11/2026, 7:04:09 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
