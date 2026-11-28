@@ -1,76 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 621,
-  "totalVerifiedInHistory": 621,
+  "applicationsSubmitted": 628,
+  "totalVerifiedInHistory": 628,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 91,
+    "iimjobs": 98,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 39,
     "indeed": 13
   },
   "appliedRolesList": [
-    {
-      "company": "Openai",
-      "title": "Account Director, Digital Native",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/52263a22-1621-4dbb-9a11-ae4490f2acc8",
-      "time": "2026-11-19T04:18:41.842Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "IIMJobs Verified Employer",
-      "title": "Adda247 - Senior Leadership Role - Business Transformation",
-      "portal": "iimjobs",
-      "url": "https://www.iimjobs.com/j/adda247-senior-leadership-role-business-transformation-1744091?ref=sp_br_prm&jobPos=2",
-      "time": "2026-11-19T04:20:08.659Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Federal Account Director, National Security",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/dc0b907b-f833-4559-8fd8-d3d4c80b58d8",
-      "time": "2026-11-19T04:20:36.703Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "IIMJobs Verified Employer",
-      "title": "Manager - Strategy & Business Transformation - Industrials & Electronics Sector",
-      "portal": "iimjobs",
-      "url": "https://www.iimjobs.com/search/business-transformation-jobs",
-      "time": "2026-11-19T04:20:44.817Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "IIMJobs Verified Employer",
-      "title": "Mankind Pharma - Manager/Assistant Manager - Business Transformation",
-      "portal": "iimjobs",
-      "url": "https://www.iimjobs.com/j/mankind-pharma-manager-assistant-manager-business-transformation-1737739?ref=sp_br&jobPos=5",
-      "time": "2026-11-19T04:20:55.564Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "IIMJobs Verified Employer",
-      "title": "Mindsprint - Business Process Delivery Head - Transformation",
-      "portal": "iimjobs",
-      "url": "https://www.iimjobs.com/search/business-transformation-jobs",
-      "time": "2026-11-19T04:21:36.880Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Account Director, Digital Native New Business",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/07fb9365-8e80-48fe-86df-08d60dd46f43",
-      "time": "2026-11-19T04:23:07.376Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Openai",
       "title": "Strategy & Operations Lead — SEA & ANZ",
@@ -4014,10 +3958,66 @@
       "url": "https://secure.indeed.com/auth?co=IN&hl=en_IN&continue=https%3A%2F%2Fin.indeed.com%2Fjobs%3Fq%3DSenior%2520Manager%26l%3DBengaluru%2C%2520Karnataka%26sc%3D0kf%253Aattr%28DSQF7%29%253B%26radius%3D25%26start%3D10%26pp%3DgQAPAAABoiEoXmkAAAACaByd3AANAQAcWLmVXC-10_q4zgAA&branding=page-two-signin&jsContinue=https%3A%2F%2Fin.indeed.com%2Fonboarding%3Fco%3DIN%26hl%3Den_IN%26from%3Dpage-two-signin%26continue%3Dhttps%253A%252F%252Fin.indeed.com%252Fjobs%253Fq%253DSenior%252520Manager%2526l%253DBengaluru%252C%252520Karnataka%2526sc%253D0kf%25253Aattr%2528DSQF7%2529%25253B%2526radius%253D25%2526start%253D10%2526pp%253DgQAPAAABoiEoXmkAAAACaByd3AANAQAcWLmVXC-10_q4zgAA&from=page-two-signin",
       "time": "2026-11-28T12:30:03.686Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Cost Transformation Consultant",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/cost-transformation-consultant-1740876?ref=sp&jobPos=18",
+      "time": "2026-11-28T12:55:00.878Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "HiLabs - Technical Program Manager",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/hilabs-technical-program-manager-1748162?ref=sp_prm&jobPos=1",
+      "time": "2026-11-28T12:55:14.039Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "EY - Program Manager - Public Health",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/ey-program-manager-public-health-1746811?ref=sp_prm&jobPos=2",
+      "time": "2026-11-28T12:55:23.100Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Tekion India - Technical Program Manager",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/tekion-india-technical-program-manager-1745794?ref=sp_prm&jobPos=3",
+      "time": "2026-11-28T12:55:32.177Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Tracxn - Senior Technical Program Manager - Data Production - IIT/BITS",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/tracxn-senior-technical-program-manager-data-production-iit-bits-1748111?ref=sp_br_prm&jobPos=5",
+      "time": "2026-11-28T12:55:41.396Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Leap Finance - Program Manager",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/leap-finance-program-manager-1746945?ref=sp_br&jobPos=6",
+      "time": "2026-11-28T12:55:50.700Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Material Depot - Program Manager - Retail",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/material-depot-program-manager-retail-1748574?ref=sp_br&jobPos=7",
+      "time": "2026-11-28T12:55:59.909Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-28T12:30:03.700Z",
-  "lastUpdated": "28/11/2026, 6:00:03 pm",
+  "lastSyncedAt": "2026-11-28T12:55:59.922Z",
+  "lastUpdated": "28/11/2026, 6:25:59 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
