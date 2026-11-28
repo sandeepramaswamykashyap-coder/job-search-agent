@@ -23,6 +23,7 @@ const { chromium } = require('playwright');
 const { detectAtsFromUrl, detectAtsFromPage, isExcluded, COMPANY_ATS_MAP } = require('./ats_detector');
 const { logApplication, getAllApplications } = require('./applications_db');
 const { fetchAllLiveATSJobs } = require('./company_ats_fetcher');
+const { isRoleRelevant } = require('./role_relevance_filter');
 
 // ATS Engines
 const greenhouse    = require('./ats_engines/greenhouse');
@@ -68,6 +69,12 @@ async function applyToPortal(page, context, job) {
   const url = job.applyUrl || job.careerUrl || job.url || job.link;
   if (!url) {
     console.log(`[PortalRouter] ⚠️ No URL for ${job.company} — skipping`);
+    return null;
+  }
+
+  // Strict Profile Relevance Guard for Sandeep Ramaswamy Kashyap
+  if (!isRoleRelevant(job.title)) {
+    console.log(`[PortalRouter] 🛑 STRICT RELEVANCE GUARD: Skipping "${job.title}" @ ${job.company}`);
     return null;
   }
 
@@ -181,7 +188,7 @@ async function runPortalApplicationCycle(jobQueue = null, dailyLimit = DAILY_POR
     }
   }
 
-  const pending = queue.filter(j => !alreadyApplied(j) && !isExcluded(j.company));
+  const pending = queue.filter(j => isRoleRelevant(j.title) && !alreadyApplied(j) && !isExcluded(j.company));
 
   console.log(`\n${'='.repeat(70)}`);
   console.log(`[PortalRouter] 🚀 Starting Company Portal Application Cycle`);

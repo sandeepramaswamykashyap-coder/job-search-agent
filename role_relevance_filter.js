@@ -1,61 +1,58 @@
 /**
  * role_relevance_filter.js
  * 
- * Strict Domain & Leadership Relevance Filter for Sandeep Ramaswamy Kashyap
+ * Battle-Tested Precision Role Relevance Filter for Sandeep Ramaswamy Kashyap
  * 
- * Candidate Profile:
- * - 15+ years experience in:
- *   1. ServiceNow (Architect, Solution Architect, Delivery Lead, Practice Lead, ITSM, GRC, HRSD)
- *   2. Business & Digital Transformation / Process Transformation / Process Excellence
- *   3. Technical Program Management (TPM) / Program Management / Delivery Management / PMO
- *   4. Intelligent Automation / AI Workflow / RPA / Agentic AI / Hyperautomation
- *   5. UAT Strategy / Quality Governance / Test Governance / Release Governance
- *   6. Operational Excellence / Operations Management (Banking, Tech, IT, BizOps, Strategy & Ops)
- *   7. Organizational Change Management (OCM) / Transition Management
- *   8. Banking Operations / Investment Banking Operations / Risk Operations
+ * Candidate Profile: 15+ years experience:
+ *   Current Title: Manager | Agentic AI & Workflow Automation at Standard Chartered GBS
+ *   Core Domains:
+ *     1. ServiceNow (Architect, Solution Architect, Delivery Lead, Practice Lead, ITSM, GRC, HRSD)
+ *     2. Business & Digital Transformation / Process Transformation / Process Excellence
+ *     3. Technical Program Management (TPM) / Program Management / Delivery Management / PMO
+ *     4. Intelligent Automation / AI Workflow / RPA / Agentic AI / Hyperautomation
+ *     5. UAT Strategy / Quality Governance / Test Governance / Release Governance
+ *     6. Operational Excellence / Operations Management (Banking, Tech, IT, BizOps, Strategy & Ops)
+ *     7. Organizational Change Management (OCM) / Transition Management
+ *     8. Banking Operations / Investment Banking Operations / Risk Operations
  */
 
-const EXCLUDE_PATTERNS = [
-  // Junior / Entry Level
+// Universal Hard Exclude Patterns (Domains completely disjoint from Sandeep's background)
+const UNIVERSAL_EXCLUDES = [
+  // Junior / Student / Entry
   /\b(intern|internship|new grad|graduate|entry level|junior|associate customer|trainee|fresher|student|apprentice|tier 1)\b/i,
 
-  // Sales / Business Development / Account Management (STRICT EXCLUDE)
-  /\b(account executive|account manager|sales|business development|bdr|sdr|growth manager|commercial director|commercial manager|deal desk|partnerships|quota|revenue director|account director|sales director|client executive|merchant success|customer success manager|enterprise sales|field sales|channel sales)\b/i,
+  // Sales / Business Development / Account Management / Revenue (STRICT EXCLUDE)
+  /\b(account executive|account manager|sales|business development|bdr|sdr|growth manager|commercial director|commercial manager|deal desk|partnerships|quota|revenue director|account director|sales director|client executive|merchant success|customer success manager|enterprise sales|field sales|channel sales|sales operations|revops|revenue operations|revenue strategy)\b/i,
 
-  // Marketing, Brand & PR (STRICT EXCLUDE - note word boundary for PR)
+  // Marketing, Brand, PR & Creative (STRICT EXCLUDE)
   /\b(marketing|brand|content|copywriter|social media|\bpr\b|public relations|communications|events manager|demand gen|seo|creative director|art director|campaign)\b/i,
 
   // Design & Creative
   /\b(designer|ui designer|ux designer|product designer|graphic designer|visual designer)\b/i,
 
-  // Hands-on Software Engineering / Coding (STRICT EXCLUDE pure developers/engineers)
-  /\b(software engineer|software developer|frontend|backend|fullstack|full stack|ios developer|android developer|mobile developer|devops|site reliability|\bsre\b|cloud engineer|firmware|hardware|embedded|compiler|systems engineer|machine learning engineer|ml engineer|data scientist|deep learning|research scientist|security engineer|network engineer|database administrator|\bdba\b)\b/i,
-
-  // Hands-on IC Developer / Engineer titles (e.g. forward deployed engineer, MTS, research engineer)
-  /\b(developer|research engineer|forward deployed engineer|member of technical staff)\b/i,
-
-  // HR / Recruiting / People
+  // HR / Recruiting / Talent
   /\b(recruiter|talent acquisition|sourcer|recruiting|hrbp|hr business partner|hr generalist|people partner|compensation|benefits|people operations|talent manager)\b/i,
 
-  // Finance, Accounting & Tax
-  /\b(financial controller|fp&a|treasury|tax manager|accounting manager|accountant|payroll|auditor|wealth manager|fund manager|equity analyst|investment analyst)\b/i,
+  // Finance, Accounting & Tax (unless banking operations/GRC)
+  /\b(financial controller|fp&a|treasury|tax manager|accounting manager|accountant|payroll|auditor|wealth manager|fund manager|equity analyst|investment analyst|corporate controller)\b/i,
 
   // Legal
-  /\b(legal counsel|corporate counsel|attorney|lawyer|paralegal|litigation|patent)\b/i,
+  /\b(legal counsel|corporate counsel|attorney|lawyer|paralegal|litigation|patent|legal operations)\b/i,
 
-  // Facilities, Workplace & Physical operations
+  // Facilities, Workplace & Physical
   /\b(workplace|occupancy|real estate|facilities|construction|manufacturing|supply chain|warehouse|logistics|store manager|retail|culinary|chef|security guard|driver|fleet)\b/i,
 
   // Healthcare / Clinical
   /\b(nurse|physician|clinical|pharmacist)\b/i,
 
-  // Non-target Operations functions
-  /\b(legal operations|community operations|travel operations|billing operations)\b/i,
+  // Non-target Operations
+  /\b(community operations|travel operations|billing operations)\b/i,
 
-  // IC Analyst / Specialist / Coordinator roles (Sandeep is 15+ yr Executive / Manager)
+  // Pure IC Analyst / Specialist / Coordinator roles (Sandeep is 15+ yr Executive / Manager)
   /\b(analyst|specialist|coordinator)\b/i
 ];
 
+// Target Relevant Leadership Domains (Must match at least one)
 const RELEVANT_DOMAINS = [
   // 1. ServiceNow
   /\b(servicenow|service now|snow)\b/i,
@@ -83,6 +80,33 @@ const RELEVANT_DOMAINS = [
 ];
 
 /**
+ * Checks whether the title represents an individual contributor software/cloud/ML engineer or developer.
+ * Preserves Program/Delivery/Operations Managers whose scope touches engineering/developer platforms.
+ */
+function isHandsOnDevOrEngineer(title) {
+  const isManagerOrLead = /\b(program manager|technical program manager|delivery manager|delivery lead|operations manager|service delivery manager|pmo|director of operations|head of operations)\b/i.test(title);
+  
+  // Specific hands-on developer roles
+  if (/\b(software developer|frontend developer|backend developer|fullstack developer|full stack developer|web developer|mobile developer|ios developer|android developer|rpa developer|python developer|java developer|developer advocate|developer relations|junior developer|senior developer)\b/i.test(title)) {
+    return true;
+  }
+
+  // Pure standalone developer
+  if (/\bdeveloper\b/i.test(title) && !isManagerOrLead) {
+    return true;
+  }
+
+  // Pure standalone engineer or engineering IC
+  const isEngIC = /\b(software engineer|cloud engineer|devops|site reliability|\bsre\b|ml engineer|machine learning engineer|data engineer|qa engineer|systems engineer|network engineer|security engineer|research engineer|forward deployed engineer|fullstack engineer|backend engineer|frontend engineer|mobile engineer|ios engineer|android engineer|platform engineer|infrastructure engineer|reliability engineer|member of technical staff)\b/i.test(title);
+  if (isEngIC) return true;
+
+  if (/\bdirector of engineering\b/i.test(title)) return true;
+  if (/\bengineer\b/i.test(title) && !isManagerOrLead) return true;
+
+  return false;
+}
+
+/**
  * Checks whether a job title is strictly relevant to Sandeep's 15+ yr leadership profile.
  * @param {string} title
  * @returns {boolean}
@@ -90,14 +114,19 @@ const RELEVANT_DOMAINS = [
 function isRoleRelevant(title) {
   if (!title || typeof title !== 'string') return false;
 
-  // 1. Strict Exclude Check
-  for (const pattern of EXCLUDE_PATTERNS) {
+  // 1. Universal Exclude Check
+  for (const pattern of UNIVERSAL_EXCLUDES) {
     if (pattern.test(title)) {
       return false;
     }
   }
 
-  // 2. Strict Domain Relevance Check
+  // 2. Hands-on Dev / Engineer Exclusion Check
+  if (isHandsOnDevOrEngineer(title)) {
+    return false;
+  }
+
+  // 3. Relevant Domain Matching
   for (const pattern of RELEVANT_DOMAINS) {
     if (pattern.test(title)) {
       return true;
@@ -109,6 +138,7 @@ function isRoleRelevant(title) {
 
 module.exports = {
   isRoleRelevant,
-  EXCLUDE_PATTERNS,
-  RELEVANT_DOMAINS
+  UNIVERSAL_EXCLUDES,
+  RELEVANT_DOMAINS,
+  isHandsOnDevOrEngineer
 };

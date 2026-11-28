@@ -776,6 +776,8 @@ async function fillFrameInputs(frame, page, roleTitle, company) {
 
       if (/sponsor|visa|work[\s_-]?permit/i.test(qLow)) {
         clickYes = false; // "Will you require sponsorship?" -> No
+      } else if (/employed.*before|worked.*before|former.*employee|previously.*employed|relative|family.*member/i.test(qLow)) {
+        clickYes = false; // "Have you been employed by this company before?" -> No
       } else if (/polygraph|clearance|security[\s_-]?clearance/i.test(qLow)) {
         clickYes = false;
       } else if (/disability|disabled|veteran|military/i.test(qLow)) {

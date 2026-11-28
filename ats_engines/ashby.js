@@ -18,12 +18,25 @@ async function applyAshby(page, job) {
     await page.goto(cleanUrl, { waitUntil: 'domcontentloaded', timeout: 25000 });
     await page.waitForTimeout(1500);
 
+    // Check if job is expired or page not found
+    const bodyText = (await page.textContent('body').catch(() => '')).toLowerCase();
+    if (
+      bodyText.includes('page not found') ||
+      bodyText.includes('the page you requested was not found') ||
+      bodyText.includes('no longer accepting applications') ||
+      bodyText.includes('job is no longer available') ||
+      bodyText.includes('this position has been closed')
+    ) {
+      console.log(`[Ashby] ⏭️ Job is closed / expired: "${job.title}" @ ${job.company}`);
+      return { success: false, reason: 'job_expired' };
+    }
+
     // If "Apply for this job" CTA is present, click it to open the application drawer/form
-    const applyBtn = page.locator('a:has-text("Apply for this job"), button:has-text("Apply for this job"), a:has-text("Apply"), button:has-text("Apply")').first();
-    if (await applyBtn.isVisible({ timeout: 2000 }).catch(() => false)) {
-      await applyBtn.click();
+    const applyBtn = page.locator('a:has-text("Apply for this Job"), button:has-text("Apply for this Job"), a:has-text("Apply"), button:has-text("Apply")').first();
+    if (await applyBtn.isVisible({ timeout: 3000 }).catch(() => false)) {
+      await applyBtn.click({ force: true }).catch(() => {});
       console.log(`[Ashby] 🖱️ Clicked "Apply" CTA`);
-      await page.waitForTimeout(1500);
+      await page.waitForTimeout(2000);
     }
 
     // Wait for the primary Ashby system input to mount

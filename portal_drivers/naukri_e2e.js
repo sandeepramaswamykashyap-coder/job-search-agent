@@ -116,7 +116,7 @@ async function ensureNaukriLoggedIn(page) {
         await passInp.fill(credentials.naukri.password);
         await SLEEP(800);
         await page.click('button[type="submit"]');
-        await page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 20000 }).catch(() => {});
+        await page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 20000 }).catch(() => { });
         await SLEEP(4000);
       } else {
         console.warn('[NaukriE2E] ⚠️ No login field found — Naukri UI may have changed again.');
@@ -171,7 +171,7 @@ async function runNaukriE2E(page, context, maxApplications = 50) {
     await SLEEP(3500);
 
     // Scroll to lazy-load cards
-    await page.evaluate(() => window.scrollBy(0, 800)).catch(() => {});
+    await page.evaluate(() => window.scrollBy(0, 800)).catch(() => { });
     await SLEEP(2000);
 
     const jobCards = await page.locator('.srp-jobtuple-wrapper, article.jobTuple, [data-job-id], .cust-job-tuple').all();
@@ -229,7 +229,7 @@ async function runNaukriE2E(page, context, maxApplications = 50) {
         // Open card in new tab
         const [openedPage] = await Promise.all([
           context.waitForEvent('page', { timeout: 8000 }).catch(() => null),
-          card.click().catch(() => {})
+          card.click().catch(() => { })
         ]);
         childPage = openedPage;
         const targetPage = childPage || page;
@@ -246,7 +246,7 @@ async function runNaukriE2E(page, context, maxApplications = 50) {
           }
 
           console.log(`[NaukriE2E] 🚀 Clicking Apply button for "${title}"...`);
-          await applyBtn.click().catch(() => {});
+          await applyBtn.click().catch(() => { });
           await SLEEP(3000);
 
           // Handle dynamic questionnaire / stepper modal
@@ -269,7 +269,7 @@ async function runNaukriE2E(page, context, maxApplications = 50) {
         console.warn(`[NaukriE2E] ⚠️ Card skipped: ${err.message.slice(0, 80)}`);
       } finally {
         if (childPage && childPage !== page && !childPage.isClosed()) {
-          await childPage.close().catch(() => {});
+          await childPage.close().catch(() => { });
         }
         await closeAllExtraTabs(context, page);
       }
