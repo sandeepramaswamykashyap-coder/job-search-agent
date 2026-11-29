@@ -1,28 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 714,
-  "totalVerifiedInHistory": 714,
+  "applicationsSubmitted": 715,
+  "totalVerifiedInHistory": 715,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 176,
+    "iimjobs": 177,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Openai",
-      "title": "Head of Performance Marketing",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/openai/cf0516c9-5227-4d7c-a8e9-219a4ac52422",
-      "time": "2026-11-19T04:54:44.583Z",
-      "status": "UNCONFIRMED"
-    },
     {
       "company": "Perplexity",
       "title": "Director, Litigation",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/aceolution-service-delivery-manager-quality-1746451?ref=sp&jobPos=1",
       "time": "2026-11-29T20:25:21.015Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Rialtes Technologies - Senior SAP Service Delivery Manager",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/rialtes-technologies-senior-sap-service-delivery-manager-1746447?ref=sp&jobPos=2",
+      "time": "2026-11-29T21:02:57.008Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-29T20:25:21.025Z",
-  "lastUpdated": "30/11/2026, 1:55:21 am",
+  "lastSyncedAt": "2026-11-29T21:02:57.023Z",
+  "lastUpdated": "30/11/2026, 2:32:57 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
