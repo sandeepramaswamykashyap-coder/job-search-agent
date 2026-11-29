@@ -1,28 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 695,
-  "totalVerifiedInHistory": 695,
+  "applicationsSubmitted": 696,
+  "totalVerifiedInHistory": 696,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 157,
+    "iimjobs": 158,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Elevenlabs",
-      "title": "Revenue Strategy & Operations",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/b28719ff-833d-49b4-8286-f59082732186",
-      "time": "2026-11-19T04:52:23.734Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Openai",
       "title": "Account Director, Large Enterprise - Tokyo",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/data-quality-and-governance-lead-master-data-management-1735212?ref=sp&jobPos=9",
       "time": "2026-11-29T11:33:48.583Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Ralph Lauren - Associate Data Governance & Quality Manager",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/ralph-lauren-associate-data-governance-and-quality-manager-1734446?ref=sp_br&jobPos=10",
+      "time": "2026-11-29T12:12:47.985Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-29T11:33:48.594Z",
-  "lastUpdated": "29/11/2026, 5:03:48 pm",
+  "lastSyncedAt": "2026-11-29T12:12:47.997Z",
+  "lastUpdated": "29/11/2026, 5:42:47 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
