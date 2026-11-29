@@ -1,28 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 700,
-  "totalVerifiedInHistory": 700,
+  "applicationsSubmitted": 701,
+  "totalVerifiedInHistory": 701,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 162,
+    "iimjobs": 163,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Elevenlabs",
-      "title": "Head of Financial Services - US Enterprise",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/7209ce9f-3c69-4dbb-adbb-6c6c068ebad0",
-      "time": "2026-11-19T04:52:54.410Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Langchain",
       "title": "Director, EMEA Professional Services",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/head-data-governance-and-data-quality-bfsi-1739549?ref=sp&jobPos=15",
       "time": "2026-11-29T14:44:21.017Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Data Governance Operations Role",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/data-governance-operations-role-1741154?ref=sp&jobPos=16",
+      "time": "2026-11-29T15:22:10.434Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-29T14:44:21.027Z",
-  "lastUpdated": "29/11/2026, 8:14:21 pm",
+  "lastSyncedAt": "2026-11-29T15:22:10.445Z",
+  "lastUpdated": "29/11/2026, 8:52:10 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
