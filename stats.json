@@ -1,28 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 693,
-  "totalVerifiedInHistory": 693,
+  "applicationsSubmitted": 694,
+  "totalVerifiedInHistory": 694,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 155,
+    "iimjobs": 156,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Elevenlabs",
-      "title": "Enterprise Deployment - Chief of Staff",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/a0389dc2-77d8-439b-960b-2acb8712991e",
-      "time": "2026-11-19T04:51:59.378Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Langchain",
       "title": "Head of Narratives",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/datagaps-product-head-data-quality-and-governance-and-modern-data-platforms-1739380?ref=sp_br&jobPos=7",
       "time": "2026-11-29T10:17:32.353Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "BCG - Senior Manager - Finance Data Governance",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/bcg-senior-manager-finance-data-governance-1733985?ref=sp_br&jobPos=8",
+      "time": "2026-11-29T10:55:47.474Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-29T10:17:32.364Z",
-  "lastUpdated": "29/11/2026, 3:47:32 pm",
+  "lastSyncedAt": "2026-11-29T10:55:47.485Z",
+  "lastUpdated": "29/11/2026, 4:25:47 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
