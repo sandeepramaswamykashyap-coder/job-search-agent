@@ -1,28 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 703,
-  "totalVerifiedInHistory": 703,
+  "applicationsSubmitted": 704,
+  "totalVerifiedInHistory": 704,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 165,
+    "iimjobs": 166,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Elevenlabs",
-      "title": "Head of Healthcare - US Enterprise",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/c4085864-14ca-4959-a3f8-3a4015c76eb5",
-      "time": "2026-11-19T04:53:23.457Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Openai",
       "title": "Head of Enterprise Risk Management",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/data-governance-lead-it-software-services-1733349?ref=sp&jobPos=18",
       "time": "2026-11-29T16:41:01.908Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Ralph Lauren - Data Product Manager",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/ralph-lauren-data-product-manager-1734427?ref=sp_br&jobPos=4",
+      "time": "2026-11-29T17:18:32.818Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-29T16:41:01.919Z",
-  "lastUpdated": "29/11/2026, 10:11:01 pm",
+  "lastSyncedAt": "2026-11-29T17:18:32.831Z",
+  "lastUpdated": "29/11/2026, 10:48:32 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
