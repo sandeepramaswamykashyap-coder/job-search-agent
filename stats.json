@@ -1,28 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 716,
-  "totalVerifiedInHistory": 716,
+  "applicationsSubmitted": 717,
+  "totalVerifiedInHistory": 717,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 178,
+    "iimjobs": 179,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Langchain",
-      "title": "Regional Vice President, Commercial - Northern Europe",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/langchain/a38cccbe-f540-4e4f-a970-3aa197c7b097",
-      "time": "2026-11-19T04:55:03.864Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Openai",
       "title": "Project Manager, Design and Construction - R&D/Lab Buildouts",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/archlynk-senior-sap-ams-service-delivery-manager-1746254?ref=sp&jobPos=3",
       "time": "2026-11-29T21:40:40.298Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Bureau Veritas - Service Delivery Manager - HR Service Desk",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/bureau-veritas-service-delivery-manager-hr-service-desk-1740958?ref=sp_br&jobPos=4",
+      "time": "2026-11-29T22:18:08.788Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-29T21:40:40.309Z",
-  "lastUpdated": "30/11/2026, 3:10:40 am",
+  "lastSyncedAt": "2026-11-29T22:18:08.802Z",
+  "lastUpdated": "30/11/2026, 3:48:08 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
