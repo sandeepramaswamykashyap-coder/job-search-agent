@@ -1,28 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 688,
-  "totalVerifiedInHistory": 688,
+  "applicationsSubmitted": 689,
+  "totalVerifiedInHistory": 689,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 151,
+    "iimjobs": 152,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 17
   },
   "appliedRolesList": [
-    {
-      "company": "Openai",
-      "title": "Strategy & Operations, Germany",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/c46d8648-b921-4b71-bb9a-f7d5c8e989f4",
-      "time": "2026-11-19T04:50:51.263Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Openai",
       "title": "Head of Sourcing Enablement & Delivery",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/jp-morgan-chase-vice-president-data-governance-lead-1747042?ref=sp_br&jobPos=2",
       "time": "2026-11-29T07:47:17.942Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Data Architect - Data Governance",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/data-architect-data-governance-1738947?ref=sp&jobPos=3",
+      "time": "2026-11-29T08:24:59.202Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-29T07:47:17.953Z",
-  "lastUpdated": "29/11/2026, 1:17:17 pm",
+  "lastSyncedAt": "2026-11-29T08:24:59.213Z",
+  "lastUpdated": "29/11/2026, 1:54:59 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
