@@ -1,28 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 680,
-  "totalVerifiedInHistory": 680,
+  "applicationsSubmitted": 681,
+  "totalVerifiedInHistory": 681,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 143,
+    "iimjobs": 144,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 17
   },
   "appliedRolesList": [
-    {
-      "company": "Openai",
-      "title": "Strategy & Operations Lead - Japan",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/openai/f76d120b-7d1b-4e80-aaf8-5d2c6b38a7ca",
-      "time": "2026-11-19T04:48:08.788Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Openai",
       "title": "Head of Dedicated Support Engineering",
@@ -4014,10 +4006,18 @@
       "url": "https://secure.indeed.com/auth?co=IN&hl=en_IN&continue=https%3A%2F%2Fin.indeed.com%2Fjobs%3Fq%3DOperations%2520Transformation%26l%3DBengaluru%2C%2520Karnataka%26sc%3D0kf%253Aattr%28DSQF7%29%253B%26radius%3D25%26start%3D10%26pp%3DgQAPAAABoiOqji0AAAACaCKZjAAUAQAAocXf66-VpMH3bULLVGZWzMIAAA&branding=page-two-signin&jsContinue=https%3A%2F%2Fin.indeed.com%2Fonboarding%3Fco%3DIN%26hl%3Den_IN%26from%3Dpage-two-signin%26continue%3Dhttps%253A%252F%252Fin.indeed.com%252Fjobs%253Fq%253DOperations%252520Transformation%2526l%253DBengaluru%252C%252520Karnataka%2526sc%253D0kf%25253Aattr%2528DSQF7%2529%25253B%2526radius%253D25%2526start%253D10%2526pp%253DgQAPAAABoiOqji0AAAACaCKZjAAUAQAAocXf66-VpMH3bULLVGZWzMIAAA&from=page-two-signin",
       "time": "2026-11-29T03:12:34.121Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Manager/Senior Manager - Data Analytics & Automation - FMCG",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/manager-senior-manager-data-analytics-and-automation-fmcg-1739548?ref=sp&jobPos=11",
+      "time": "2026-11-29T03:29:04.661Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-29T03:12:34.144Z",
-  "lastUpdated": "29/11/2026, 8:42:34 am",
+  "lastSyncedAt": "2026-11-29T03:29:04.671Z",
+  "lastUpdated": "29/11/2026, 8:59:04 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
