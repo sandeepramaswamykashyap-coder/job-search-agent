@@ -1,36 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 710,
-  "totalVerifiedInHistory": 710,
+  "applicationsSubmitted": 712,
+  "totalVerifiedInHistory": 712,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 172,
+    "iimjobs": 174,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Openai",
-      "title": "Marketing Technology & Operations Lead, APAC",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/openai/a57bb806-0d67-48ba-96cc-695667eae41a",
-      "time": "2026-11-19T04:54:25.465Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Langchain",
-      "title": "Regional Vice President, Sales DACH",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/langchain/ebfd7cd4-c9cd-46bd-b406-3fadaffcecef",
-      "time": "2026-11-19T04:54:35.725Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Perplexity",
       "title": "Program Manager, Talent Acquisition",
@@ -4014,10 +3998,26 @@
       "url": "https://www.iimjobs.com/j/data-product-manager-reltio-mdm-1735737?ref=sp&jobPos=18",
       "time": "2026-11-29T19:10:16.322Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Senior Manager - US Tax Delivery",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/senior-manager-us-tax-delivery-1747488?ref=sp&jobPos=17",
+      "time": "2026-11-29T19:47:32.684Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Senior Manager - Online Vertical - Home Service",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/senior-manager-online-vertical-home-service-1745029?ref=sp&jobPos=7",
+      "time": "2026-11-29T19:47:42.603Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-29T19:10:16.330Z",
-  "lastUpdated": "30/11/2026, 12:40:16 am",
+  "lastSyncedAt": "2026-11-29T19:47:42.613Z",
+  "lastUpdated": "30/11/2026, 1:17:42 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
