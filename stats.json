@@ -1,28 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 692,
-  "totalVerifiedInHistory": 692,
+  "applicationsSubmitted": 693,
+  "totalVerifiedInHistory": 693,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 154,
+    "iimjobs": 155,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Langchain",
-      "title": "Regional Director, Enterprise Sales",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/langchain/6c5eacaf-0f0c-43c5-bac8-78c98424b979",
-      "time": "2026-11-19T04:51:57.346Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Elevenlabs",
       "title": "Enterprise Deployment - Chief of Staff",
@@ -4014,10 +4006,18 @@
       "url": "https://in.indeed.com/jobs?q=Program+Manager&l=Bengaluru%2C+Karnataka&radius=25&sc=0kf%3Aattr%28DSQF7%29%3B&from=searchOnDesktopSerp&vjk=fc114a1252497493",
       "time": "2026-11-29T09:56:31.297Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Datagaps - Product Head - Data Quality & Governance & Modern Data Platforms",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/datagaps-product-head-data-quality-and-governance-and-modern-data-platforms-1739380?ref=sp_br&jobPos=7",
+      "time": "2026-11-29T10:17:32.353Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-29T09:56:31.315Z",
-  "lastUpdated": "29/11/2026, 3:26:31 pm",
+  "lastSyncedAt": "2026-11-29T10:17:32.364Z",
+  "lastUpdated": "29/11/2026, 3:47:32 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
