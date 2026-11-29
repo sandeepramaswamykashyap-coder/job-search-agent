@@ -1,36 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 712,
-  "totalVerifiedInHistory": 712,
+  "applicationsSubmitted": 714,
+  "totalVerifiedInHistory": 714,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 174,
+    "iimjobs": 176,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Perplexity",
-      "title": "Program Manager, Talent Acquisition",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/Perplexity/8ede25ea-9212-4007-bb99-feae4d1a3014",
-      "time": "2026-11-19T04:54:37.776Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Head of Performance Marketing",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/cf0516c9-5227-4d7c-a8e9-219a4ac52422",
-      "time": "2026-11-19T04:54:41.140Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Openai",
       "title": "Head of Performance Marketing",
@@ -4014,10 +3998,26 @@
       "url": "https://www.iimjobs.com/j/senior-manager-online-vertical-home-service-1745029?ref=sp&jobPos=7",
       "time": "2026-11-29T19:47:42.603Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Service Delivery Manager - Performance & Continuous Improvement - Shared Service",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/service-delivery-manager-performance-and-continuous-improvement-shared-services-1742188?ref=sp&jobPos=14",
+      "time": "2026-11-29T20:25:11.224Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Aceolution - Service Delivery Manager - Quality",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/aceolution-service-delivery-manager-quality-1746451?ref=sp&jobPos=1",
+      "time": "2026-11-29T20:25:21.015Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-29T19:47:42.613Z",
-  "lastUpdated": "30/11/2026, 1:17:42 am",
+  "lastSyncedAt": "2026-11-29T20:25:21.025Z",
+  "lastUpdated": "30/11/2026, 1:55:21 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
