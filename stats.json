@@ -1,28 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 704,
-  "totalVerifiedInHistory": 704,
+  "applicationsSubmitted": 705,
+  "totalVerifiedInHistory": 705,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 166,
+    "iimjobs": 167,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Openai",
-      "title": "Head of Enterprise Risk Management",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/openai/db40bc4f-c7fb-47d5-a7cc-918fb8b1f815",
-      "time": "2026-11-19T04:53:25.560Z",
-      "status": "UNCONFIRMED"
-    },
     {
       "company": "Openai",
       "title": "Compensation Programs & Operations Lead",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/ralph-lauren-data-product-manager-1734427?ref=sp_br&jobPos=4",
       "time": "2026-11-29T17:18:32.818Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "MtaSysinc - Data Product Manager - Inventory Management",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/mtasysinc-data-product-manager-inventory-management-1741134?ref=sp&jobPos=5",
+      "time": "2026-11-29T17:55:30.589Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-29T17:18:32.831Z",
-  "lastUpdated": "29/11/2026, 10:48:32 pm",
+  "lastSyncedAt": "2026-11-29T17:55:30.601Z",
+  "lastUpdated": "29/11/2026, 11:25:30 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
