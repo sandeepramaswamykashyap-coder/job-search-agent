@@ -1,7 +1,7 @@
 {
-  "jobsScanned": 5756,
-  "applicationsSubmitted": 760,
-  "totalVerifiedInHistory": 760,
+  "jobsScanned": 5846,
+  "applicationsSubmitted": 769,
+  "totalVerifiedInHistory": 769,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 36,
@@ -11,82 +11,10 @@
     "iimjobs": 187,
     "ashby": 49,
     "unconfirmed": 59,
-    "naukri": 45,
+    "naukri": 54,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Supabase",
-      "title": "Product Manager -  Administration & Governance",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/supabase/c20228c2-45ff-4b77-ab77-906f39a06ca3",
-      "time": "2026-11-19T04:59:59.050Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Account Director - MENA",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/93002b15-b30c-4c98-a7e0-2ef185e4b88f",
-      "time": "2026-11-19T05:00:15.809Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Partner Director, EY North America",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/fcfc366b-354d-4604-9fc3-ede92e531a61",
-      "time": "2026-11-19T05:00:22.283Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Partner Director, EY North America",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/openai/fcfc366b-354d-4604-9fc3-ede92e531a61",
-      "time": "2026-11-19T05:00:22.312Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Supabase",
-      "title": "Director of Technology Partnerships",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/supabase/090aa2a7-e0ee-49a6-837e-6817147d2d31",
-      "time": "2026-11-19T05:00:26.510Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Head of LATAM Marketing",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/913f64e2-c621-4739-9446-7d523b8d4e43",
-      "time": "2026-11-19T05:00:38.228Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "Partner Director, IBM North America",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/openai/5a55fa31-64fd-4bf9-8c12-48f0d6fe1d69",
-      "time": "2026-11-19T05:00:43.143Z",
-      "status": "UNCONFIRMED"
-    },
-    {
-      "company": "Openai",
-      "title": "Partner Director, IBM North America",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/5a55fa31-64fd-4bf9-8c12-48f0d6fe1d69",
-      "time": "2026-11-19T05:00:51.446Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Senior Manager, Account Executive | Mid-Market",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/60ed4fac-3833-4495-9b0f-75e6dfe4b36c",
-      "time": "2026-11-19T05:01:17.256Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Ramp",
       "title": "Senior Manager, Account Executive | Mid-Market",
@@ -4014,10 +3942,82 @@
       "url": "https://remoteOK.com/remote-jobs/remote-project-manager-syner-g-1137806",
       "time": "2026-11-30T04:27:26.429Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "JPMorgan Chase Bank",
+      "title": "Securities Services - Data & AI Product Manager - Vice President",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T04:44:42.652Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Wissen Infotech",
+      "title": "Product Manager- Market & Reference Data",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T04:46:39.377Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "German MNC",
+      "title": "Growth Product Manager B2B Cloud Marketplace & Data Platform Germn MNC",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T04:47:21.561Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Capgemini",
+      "title": "Client Partner - Financial Services",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T04:52:10.938Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Mega Business Consulting",
+      "title": "Program Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T04:52:49.816Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Happiest Minds Technologies",
+      "title": "Product Manager / Product Owner - Healthcare Domain",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T04:56:18.943Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Cargill",
+      "title": "Senior Consultant, Data & Analytics Reporting",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T04:58:27.101Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Apex Group",
+      "title": "Market Data Enablement Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T04:59:09.702Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Marsh McLennan",
+      "title": "Manager (Energy Trading and Risk Management)",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:00:22.623Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-30T04:32:44.838Z",
-  "lastUpdated": "30/11/2026, 10:02:44 am",
+  "lastSyncedAt": "2026-11-30T05:00:22.636Z",
+  "lastUpdated": "30/11/2026, 10:30:22 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
