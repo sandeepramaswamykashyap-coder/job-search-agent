@@ -1,7 +1,7 @@
 {
-  "jobsScanned": 5936,
-  "applicationsSubmitted": 88,
-  "totalVerifiedInHistory": 785,
+  "jobsScanned": 6026,
+  "applicationsSubmitted": 802,
+  "totalVerifiedInHistory": 802,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 36,
@@ -11,146 +11,10 @@
     "iimjobs": 187,
     "ashby": 49,
     "unconfirmed": 59,
-    "naukri": 70,
+    "naukri": 87,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Openai",
-      "title": "Technical Operations Analyst, User Safety & Risk Operations",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/7b867d19-f018-4c08-8183-d2358b733ee5",
-      "time": "2026-11-19T05:03:14.893Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "People Operations Lead",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/a751b58c-1d1b-48c6-96b4-c668100a9787",
-      "time": "2026-11-19T05:03:30.798Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Senior Technical Program Manager",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/8be55ffc-d512-4ef3-a14d-3a4cb29a60d4",
-      "time": "2026-11-19T05:03:32.734Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Senior Technical Program Manager",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/ramp/8be55ffc-d512-4ef3-a14d-3a4cb29a60d4",
-      "time": "2026-11-19T05:03:33.252Z",
-      "status": "UNCONFIRMED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Product Operations Specialist | Procurement",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/871d2fc8-def8-4837-a9b0-7cc4fe126c2b",
-      "time": "2026-11-19T05:03:58.095Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Head of EMEA Marketing",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/5e69951b-adac-4e61-9884-eaaea68c059b",
-      "time": "2026-11-19T05:03:59.596Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Product Operations Specialist | Procurement",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/871d2fc8-def8-4837-a9b0-7cc4fe126c2b",
-      "time": "2026-11-19T05:04:00.890Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Senior Manager, Account Manager, Enterprise",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/96250bac-465c-4524-bc7c-ba0f0b05310f",
-      "time": "2026-11-19T05:04:22.576Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Senior Manager, Account Manager, Enterprise",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/ramp/96250bac-465c-4524-bc7c-ba0f0b05310f",
-      "time": "2026-11-19T05:04:22.942Z",
-      "status": "UNCONFIRMED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Account Director - Qatar",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/5308cb82-896c-4f9a-86fd-1d65962ef118",
-      "time": "2026-11-19T05:04:26.241Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Product Operations | General Builder (All Levels)",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285",
-      "time": "2026-11-19T05:04:48.161Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Head of Analyst Relations",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/a3f31e70-e948-44d0-8ce3-f16b2979ff52",
-      "time": "2026-11-19T05:04:50.552Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Product Operations | General Builder (All Levels)",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285",
-      "time": "2026-11-19T05:04:58.722Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "KYB Operations Lead, UK",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/1e3b5c1e-28aa-4a8b-9af6-785df4aacd5f",
-      "time": "2026-11-19T05:05:12.659Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Partner Director - US",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/9b77007b-02f8-4d25-8f46-fab3a06ea1c0",
-      "time": "2026-11-19T05:05:18.346Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "KYB Operations Lead, UK",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/ramp/1e3b5c1e-28aa-4a8b-9af6-785df4aacd5f",
-      "time": "2026-11-19T05:05:18.797Z",
-      "status": "UNCONFIRMED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Research Engineer, Agentic Systems",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/f90d32c1-7c10-4161-8913-075e1b423697",
-      "time": "2026-11-19T05:05:38.259Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Sentry",
       "title": "Director of Engineering, Platform (Runtime & Stateful Systems)",
@@ -4016,64 +3880,144 @@
       "status": "SUBMITTED"
     },
     {
-      "company": "Smart Suites",
-      "title": "Vehicle Sourcing &amp; Import Operations Manager",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/smart-suites-vehicle-sourcing-import-operations-manager",
-      "time": "2026-11-30T05:57:50.164Z"
+      "company": "EY",
+      "title": "BCM-FINACLE-Techno Functional-Manager-GDSF02",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:05:45.658Z",
+      "status": "SUBMITTED"
     },
     {
-      "company": "Grüns",
-      "title": "People Operations Manager",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/gruns-people-operations-manager",
-      "time": "2026-11-30T05:57:50.170Z"
+      "company": "EY",
+      "title": "RC - REGULATORY COMPLIANCE - Clinical - CA - Veeva - Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:06:29.263Z",
+      "status": "SUBMITTED"
     },
     {
-      "company": "Lighthouse",
-      "title": "Review Program Manager",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/lighthouse-review-program-manager",
-      "time": "2026-11-30T05:57:50.172Z"
+      "company": "ADP",
+      "title": "FinOps Showback Lead",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:09:52.426Z",
+      "status": "SUBMITTED"
     },
     {
-      "company": "Super Speciosa",
-      "title": "Supply Chain &amp; Operations Manager - LATAM",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/super-speciosa-supply-chain-operations-manager-latam",
-      "time": "2026-11-30T05:57:50.174Z"
+      "company": "Epam Systems",
+      "title": "Lead Business Analyst - Capital Markets Initiatives",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:12:36.611Z",
+      "status": "SUBMITTED"
     },
     {
-      "company": "Toptal",
-      "title": "Agile Program Manager",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-agile-program-manager-toptal-1137692",
-      "time": "2026-11-30T05:57:50.178Z"
+      "company": "Leading IT Service Provider",
+      "title": "Principal Consultant - People & Change Management",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:13:17.733Z",
+      "status": "SUBMITTED"
     },
     {
-      "company": "Mecka",
-      "title": "Partner Operations Manager",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-partner-operations-manager-mecka-1137609",
-      "time": "2026-11-30T05:57:50.183Z"
+      "company": "Hewlett Packard Enterprise",
+      "title": "Management of Change (MOC) Lead - Sales & Partner Enablement",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:13:59.914Z",
+      "status": "SUBMITTED"
     },
     {
-      "company": "Smile Digital Health",
-      "title": "Cloud Engineer Automation",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-cloud-engineer-automation-smile-digital-health-1137600",
-      "time": "2026-11-30T05:57:50.186Z"
+      "company": "EY",
+      "title": "Organizational Change Management-Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:16:06.057Z",
+      "status": "SUBMITTED"
     },
     {
-      "company": "Proxify",
-      "title": "Senior QA Automation Engineer",
-      "portal": "workingnomads",
-      "url": "https://www.workingnomads.com/job/go/2007928/",
-      "time": "2026-11-30T05:57:50.189Z"
+      "company": "Grant Thornton",
+      "title": "Manager EBP",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:16:49.325Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Infosys",
+      "title": "Mainframe Modernisation Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:18:10.208Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Sigmoid",
+      "title": "Insurance Analytics Leader",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:18:57.963Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Infosys",
+      "title": "Generative AI Consultant",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:20:54.381Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "EY",
+      "title": "Next Frontier Quantum Lead - Innovation and Data Office",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:22:20.040Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "EY",
+      "title": "Risk Consulting - Digital Risk -Sr Manager- IT Controls",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:23:03.643Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "EY",
+      "title": "Senior Manager - Generative AI",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:23:45.174Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Innefu Labs",
+      "title": "IRS Sales Professional",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:26:28.353Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Informa Connect",
+      "title": "Senior Technical Programme Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:27:10.586Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Uber",
+      "title": "Lead Product Manager - Earner",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T06:28:03.053Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-30T05:53:08.954Z",
-  "lastUpdated": "30/11/2026, 11:23:08 am",
+  "lastSyncedAt": "2026-11-30T06:28:03.606Z",
+  "lastUpdated": "30/11/2026, 11:58:03 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
