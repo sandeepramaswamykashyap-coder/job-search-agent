@@ -60,13 +60,15 @@ const SENIOR_ROLES = [
 // ── Domain relevance signals (at least one must match title) ──────────────────
 const NAUKRI_RELEVANT_SIGNALS = [
   'servicenow', 'transformation', 'change management', 'program manager',
-  'programme manager', 'portfolio', 'pmo', 'uat', 'user acceptance',
-  'intelligent automation', 'automation manager', 'rpa', 'hyperautomation',
-  'operational excellence', 'operations manager', 'service delivery',
-  'service transition', 'data governance', 'data product', 'data quality',
-  'agile delivery', 'agile coach', 'scrum master', 'senior manager',
-  'senior operations', 'risk operations', 'regulatory change',
+  'programme manager', 'program delivery', 'programme delivery', 'portfolio', 'pmo',
+  'uat', 'user acceptance', 'intelligent automation', 'automation manager', 'rpa',
+  'hyperautomation', 'agentic', 'ai workflow', 'operational excellence',
+  'operations manager', 'operations lead', 'service delivery', 'delivery lead',
+  'service transition', 'transition manager', 'transition lead', 'data governance',
+  'data product', 'data quality', 'agile delivery', 'agile coach', 'scrum master',
+  'senior manager', 'senior operations', 'risk operations', 'regulatory change',
   'banking operations', 'business transformation', 'digital transformation',
+  'chief of staff', 'project director', 'it project manager',
 ];
 
 // ── Hard-exclude irrelevant domains ──────────────────────────────────────────

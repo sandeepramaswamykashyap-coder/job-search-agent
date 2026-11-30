@@ -406,6 +406,10 @@ async function main() {
         args: [
           '--disable-blink-features=AutomationControlled',
           '--no-sandbox',
+          '--disable-background-networking',
+          '--disable-default-apps',
+          '--disable-extensions',
+          '--mute-audio',
         ]
       });
 

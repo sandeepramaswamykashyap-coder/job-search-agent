@@ -13,6 +13,7 @@ undelivered_email_cleaner.py — Automated Bounce Purger & Undelivered Cold Emai
 
 import imaplib
 import email
+from datetime import datetime, timedelta
 import json
 import os
 import re
@@ -62,7 +63,7 @@ def clean_undelivered():
     sent_deleted_count = 0
 
     try:
-        mail = imaplib.IMAP4_SSL('imap.gmail.com')
+        mail = imaplib.IMAP4_SSL('imap.gmail.com', timeout=20)
         mail.login(USER, PASS)
         print("✅ Connected to Gmail IMAP successfully.", flush=True)
     except Exception as e:
@@ -85,15 +86,25 @@ def clean_undelivered():
         except Exception as e:
             print(f"⚠️ INBOX cleanup notice: {e}", flush=True)
 
-        # 2. Check Sent Mail for any emails to bounced addresses and delete them
+        # 2. Check Sent Mail (last 7 days) for any emails to bounced addresses and delete them
         try:
             mail.select('"[Gmail]/Sent Mail"')
-            status, messages = mail.search(None, '(SINCE "20-Sep-2026")')
+            since_date = (datetime.now() - timedelta(days=7)).strftime('%d-%b-%Y')
+            status, messages = mail.search(None, f'(SINCE "{since_date}")')
             if messages and messages[0]:
-                for e_id in messages[0].split():
-                    try:
-                        res, data = mail.fetch(e_id, '(BODY[HEADER.FIELDS (TO)])')
-                        to_header = (data[0][1].decode('utf-8', errors='ignore') if data and data[0] else '').lower()
+                msg_ids = messages[0].split()[-150:]
+                if msg_ids:
+                    id_range = b','.join(msg_ids)
+                    res, data = mail.fetch(id_range, '(BODY.PEEK[HEADER.FIELDS (TO)])')
+                    for item in (data or []):
+                        if not isinstance(item, tuple) or len(item) < 2:
+                            continue
+                        meta = item[0].decode('utf-8', errors='ignore')
+                        seq_match = re.match(r'^(\d+)\s', meta)
+                        if not seq_match:
+                            continue
+                        e_id = seq_match.group(1).encode()
+                        to_header = item[1].decode('utf-8', errors='ignore').lower()
                         for target in bounced_emails:
                             if target in to_header:
                                 mail.store(e_id, '+FLAGS', '\\Deleted')
@@ -101,9 +112,8 @@ def clean_undelivered():
                                 sent_deleted_count += 1
                                 print(f"[*] Deleted sent email to bounced recipient: {target}", flush=True)
                                 break
-                    except Exception:
-                        pass
-                mail.expunge()
+                    if sent_deleted_count > 0:
+                        mail.expunge()
             print(f"[*] Sent Mail cleanup: {sent_deleted_count} sent emails deleted.", flush=True)
         except Exception as e:
             print(f"⚠️ Sent cleanup notice: {e}", flush=True)

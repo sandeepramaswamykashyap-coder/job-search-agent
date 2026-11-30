@@ -25,7 +25,10 @@ fi
 pkill -f "caffeinate -s -i -d" 2>/dev/null
 pkill -f "live_continuous_submission_engine.js" 2>/dev/null
 pkill -f "run_visible_portals.js" 2>/dev/null
+pkill -f "visible_tier1_desktop_runner.js" 2>/dev/null
 pkill -f "inbox_auto_cleaner.js" 2>/dev/null
+pkill -f "inbox_auto_cleaner.py" 2>/dev/null
+pkill -f "undelivered_email_cleaner.py" 2>/dev/null
 pkill -f "scheduler.js" 2>/dev/null
 pkill -f "watchdog.js" 2>/dev/null
 pkill -f "job-search-agent/.playwright-browsers" 2>/dev/null

@@ -47,35 +47,43 @@ const SEED_DISCOVERY_CANDIDATES = [
 
 function checkEndpoint(url) {
   return new Promise((resolve) => {
-    try {
-      const req = https.get(url, { headers: { 'User-Agent': 'Mozilla/5.0' }, timeout: 6000 }, (res) => {
-        if (res.statusCode >= 200 && res.statusCode < 300) {
-          let data = '';
-          res.on('data', chunk => data += chunk);
-          res.on('end', () => {
-            try {
-              const json = JSON.parse(data);
-              const count = Array.isArray(json) ? json.length :
-                            (json.jobs ? json.jobs.length :
-                            (json.content ? json.content.length : 0));
-              resolve({ valid: count > 0, count });
-            } catch (_) {
-              resolve({ valid: false, count: 0 });
-            }
-          });
-        } else {
-          resolve({ valid: false, count: 0 });
-        }
-      });
-      req.on('error', () => resolve({ valid: false, count: 0 }));
-      req.on('timeout', () => { req.destroy(); resolve({ valid: false, count: 0 }); });
-    } catch (_) {
-      resolve({ valid: false, count: 0 });
-    }
+    let settled = false;
+    const finish = (val) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(hardTimer);
+      resolve(val);
+    };
+    const req = https.get(url, { headers: { 'User-Agent': 'Mozilla/5.0' }, timeout: 5000 }, (res) => {
+      if (res.statusCode >= 200 && res.statusCode < 300) {
+        let data = '';
+        res.on('data', chunk => data += chunk);
+        res.on('end', () => {
+          try {
+            const json = JSON.parse(data);
+            const count = Array.isArray(json) ? json.length :
+                          (json.jobs ? json.jobs.length :
+                          (json.content ? json.content.length : 0));
+            finish({ valid: count > 0, count });
+          } catch (_) {
+            finish({ valid: false, count: 0 });
+          }
+        });
+      } else {
+        res.resume();
+        finish({ valid: false, count: 0 });
+      }
+    });
+    const hardTimer = setTimeout(() => {
+      try { req.destroy(); } catch (_) {}
+      finish({ valid: false, count: 0 });
+    }, 6000);
+    req.on('error', () => finish({ valid: false, count: 0 }));
+    req.on('timeout', () => { try { req.destroy(); } catch (_) {} finish({ valid: false, count: 0 }); });
   });
 }
 
-async function runDailyPortalDiscovery() {
+async function runDailyPortalDiscovery(force = false) {
   console.log('\n======================================================================');
   console.log('🔍 [PortalExpander] STARTING DAILY AUTONOMOUS PORTAL DISCOVERY SWEEP');
   console.log(`Timestamp: ${new Date().toLocaleString()}`);
@@ -88,42 +96,58 @@ async function runDailyPortalDiscovery() {
     } catch (_) {}
   }
 
+  const lastRunMs = dynamicDb.lastDiscoveryAt ? Date.parse(dynamicDb.lastDiscoveryAt) : 0;
+  if (!force && !process.argv.includes('--force') && lastRunMs && (Date.now() - lastRunMs) < 12 * 60 * 60 * 1000) {
+    console.log(`[PortalExpander] ⏭️ Discovery ran recently (${dynamicDb.lastDiscoveryAt}) — using cached ${dynamicDb.greenhouse.length + dynamicDb.lever.length + dynamicDb.ashby.length + dynamicDb.smartrecruiters.length} portals.`);
+    return dynamicDb;
+  }
+
   let newlyAdded = 0;
+  const tasks = [];
 
   for (const slug of SEED_DISCOVERY_CANDIDATES) {
     const cleanSlug = slug.toLowerCase().replace(/[^a-z0-9]/g, '');
 
-    // Check Ashby
     if (!dynamicDb.ashby.includes(cleanSlug)) {
-      const res = await checkEndpoint(`https://api.ashbyhq.com/posting-api/job-board/${cleanSlug}`);
-      if (res.valid) {
-        dynamicDb.ashby.push(cleanSlug);
-        newlyAdded++;
-        console.log(`[PortalExpander] ⚡ Discovered active Ashby board: "${cleanSlug}" (${res.count} live jobs)`);
-      }
+      tasks.push(async () => {
+        const res = await checkEndpoint(`https://api.ashbyhq.com/posting-api/job-board/${cleanSlug}`);
+        if (res.valid && !dynamicDb.ashby.includes(cleanSlug)) {
+          dynamicDb.ashby.push(cleanSlug);
+          newlyAdded++;
+          console.log(`[PortalExpander] ⚡ Discovered active Ashby board: "${cleanSlug}" (${res.count} live jobs)`);
+        }
+      });
     }
 
-    // Check Greenhouse
     if (!dynamicDb.greenhouse.includes(cleanSlug)) {
-      const res = await checkEndpoint(`https://boards-api.greenhouse.io/v1/boards/${cleanSlug}/jobs`);
-      if (res.valid) {
-        dynamicDb.greenhouse.push(cleanSlug);
-        newlyAdded++;
-        console.log(`[PortalExpander] 🏢 Discovered active Greenhouse board: "${cleanSlug}" (${res.count} live jobs)`);
-      }
+      tasks.push(async () => {
+        const res = await checkEndpoint(`https://boards-api.greenhouse.io/v1/boards/${cleanSlug}/jobs`);
+        if (res.valid && !dynamicDb.greenhouse.includes(cleanSlug)) {
+          dynamicDb.greenhouse.push(cleanSlug);
+          newlyAdded++;
+          console.log(`[PortalExpander] 🏢 Discovered active Greenhouse board: "${cleanSlug}" (${res.count} live jobs)`);
+        }
+      });
     }
 
-    // Check Lever
     if (!dynamicDb.lever.includes(cleanSlug)) {
-      const res = await checkEndpoint(`https://api.lever.co/v0/postings/${cleanSlug}?mode=json`);
-      if (res.valid) {
-        dynamicDb.lever.push(cleanSlug);
-        newlyAdded++;
-        console.log(`[PortalExpander] 🎯 Discovered active Lever board: "${cleanSlug}" (${res.count} live jobs)`);
-      }
+      tasks.push(async () => {
+        const res = await checkEndpoint(`https://api.lever.co/v0/postings/${cleanSlug}?mode=json`);
+        if (res.valid && !dynamicDb.lever.includes(cleanSlug)) {
+          dynamicDb.lever.push(cleanSlug);
+          newlyAdded++;
+          console.log(`[PortalExpander] 🎯 Discovered active Lever board: "${cleanSlug}" (${res.count} live jobs)`);
+        }
+      });
     }
   }
 
+  const CONCURRENCY = 15;
+  for (let i = 0; i < tasks.length; i += CONCURRENCY) {
+    await Promise.all(tasks.slice(i, i + CONCURRENCY).map(fn => fn().catch(() => {})));
+  }
+
+  dynamicDb.lastDiscoveryAt = new Date().toISOString();
   fs.writeFileSync(DYNAMIC_COMPANIES_FILE, JSON.stringify(dynamicDb, null, 2));
   console.log(`[PortalExpander] ✅ Daily Portal Sweep complete. Newly added: ${newlyAdded} portals.`);
   console.log(`[PortalExpander] 📊 Total dynamic portals in database: ${dynamicDb.greenhouse.length + dynamicDb.lever.length + dynamicDb.ashby.length + dynamicDb.smartrecruiters.length}`);

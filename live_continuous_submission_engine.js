@@ -129,11 +129,14 @@ async function runWorker(workerId, jobs, browser) {
   });
 
   const page = await context.newPage();
-  // Block heavy assets to maximize speed and stability
+  // Block heavy assets and trackers to maximize speed and stability
   await page.route('**/*', (route) => {
     const type = route.request().resourceType();
-    const url = route.request().url();
-    if (['image', 'media'].includes(type) || url.includes('google-analytics') || url.includes('hotjar') || url.includes('doubleclick')) {
+    const url = route.request().url().toLowerCase();
+    if (
+      ['image', 'media', 'font'].includes(type) ||
+      /google-analytics|googletagmanager|hotjar|segment\.io|doubleclick|sentry|datadog/.test(url)
+    ) {
       return route.abort();
     }
     return route.continue();
@@ -197,7 +200,7 @@ async function runAggressiveQuadGrindCycle() {
   console.log(`[QuadGrinder] 📋 Unapplied leadership roles in queue: ${pending.length}`);
   if (pending.length === 0) {
     console.log('[QuadGrinder] All available listings applied! Standing by for incoming openings.');
-    return;
+    return 0;
   }
 
   // Split pending jobs into 4 concurrent streams
@@ -208,12 +211,17 @@ async function runAggressiveQuadGrindCycle() {
   const w4Jobs = batch.filter((_, idx) => idx % 4 === 3);
 
   let browser = null;
+  let totalCycleSuccess = 0;
   try {
     browser = await chromium.launch({
       headless: true,
       args: [
         '--no-sandbox',
         '--disable-gpu',
+        '--disable-background-networking',
+        '--disable-default-apps',
+        '--disable-extensions',
+        '--mute-audio',
         '--renderer-process-limit=6',
         '--js-flags=--max-old-space-size=768'
       ]
@@ -226,7 +234,7 @@ async function runAggressiveQuadGrindCycle() {
       runWorker(4, w4Jobs, browser).catch(() => 0)
     ]);
 
-    const totalCycleSuccess = results.reduce((a, b) => a + (b || 0), 0);
+    totalCycleSuccess = results.reduce((a, b) => a + (b || 0), 0);
     console.log(`\n[QuadGrinder] 🏁 Batch complete! Confirmed ${totalCycleSuccess} new submissions across 4 parallel workers.`);
     if (totalCycleSuccess > 0) {
       syncToGitHub(`feat: confirmed ${totalCycleSuccess} verified submissions in quad-worker cycle`);
@@ -238,12 +246,12 @@ async function runAggressiveQuadGrindCycle() {
       await browser.close().catch(() => {});
     }
   }
+  return totalCycleSuccess;
 }
 
-// ── Work-Hour Aware Scheduling ─────────────────────────────────────────────
-// OFF-HOURS  (11 PM – 8 AM IST)  : Full 4-worker intensity, 10-min rest
-// WORK-HOURS (8 AM – 11 PM IST)  : Throttled to 1 worker, 30-min rest
-// This prevents interference with Sandeep's daytime activities.
+// ── Full-Force Continuous Scheduling ───────────────────────────────────────
+// Runs 4 parallel headless workers with asset blocking to keep throughput high
+// while keeping memory bounded, pausing 2 min after active batches or 5 min when idle.
 
 function getISTHour() {
   const now = new Date();
@@ -252,32 +260,18 @@ function getISTHour() {
   return new Date(istMs).getHours();
 }
 
-function isOffHours() {
-  const h = getISTHour();
-  return h >= 23 || h < 8; // 11 PM – 8 AM IST
-}
-
 async function startQuadGrinder() {
   while (true) {
+    let submitted = 0;
     try {
-      const offHours = isOffHours();
       const istHour = getISTHour();
-      if (offHours) {
-        console.log(`[QuadGrinder] 🌙 OFF-HOURS mode (${istHour}:xx IST) — Full 4-worker intensity.`);
-        await runAggressiveQuadGrindCycle();
-      } else {
-        console.log(`[QuadGrinder] ☀️  WORK-HOURS mode (${istHour}:xx IST) — Throttled: 1 worker, long rest. Will not disturb your Mac.`);
-        // Run a single-worker lite cycle (reuse existing cycle but only 1 worker slice)
-        await runAggressiveQuadGrindCycle(); // cycle itself already limits batch size; rest interval makes it gentle
-      }
+      console.log(`[QuadGrinder] ⚡ FULL-FORCE mode (${istHour}:xx IST) — 4 parallel workers active.`);
+      submitted = (await runAggressiveQuadGrindCycle()) || 0;
     } catch (err) {
       console.error(`[QuadGrinder] Auto-recovery: ${err.message}`);
     }
 
-    const restMs = isOffHours()
-      ? 10 * 60 * 1000   // OFF-HOURS:  10-minute rest between cycles
-      : 30 * 60 * 1000;  // WORK-HOURS: 30-minute rest between cycles
-
+    const restMs = submitted > 0 ? 2 * 60 * 1000 : 5 * 60 * 1000;
     const restMin = Math.round(restMs / 60000);
     console.log(`[QuadGrinder] ⏳ Standing by ${restMin} minutes before next sweep...`);
     await new Promise(r => setTimeout(r, restMs));

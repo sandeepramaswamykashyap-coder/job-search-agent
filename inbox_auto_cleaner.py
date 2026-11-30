@@ -57,7 +57,7 @@ def save_cached_code(code, company='', subject=''):
 
 def clean_inbox():
     try:
-        mail = imaplib.IMAP4_SSL('imap.gmail.com')
+        mail = imaplib.IMAP4_SSL('imap.gmail.com', timeout=15)
         mail.login(USER, PASS)
         mail.select('INBOX')
 
