@@ -7,7 +7,7 @@
     "underEvaluation_3_4_days": 0,
     "followUpEligible_5plus_days": 223
   },
-  "lastUpdated": "2026-11-30T16:10:05.693Z",
+  "lastUpdated": "2026-11-30T16:12:50.409Z",
   "emailsList": [
     {
       "type": "Cold Email",
@@ -2338,7 +2338,7 @@
       "title": "N/A",
       "profileUrl": "https://www.linkedin.com/in/kumargouravdakhinray/",
       "dispatchedAt": "2026-08-20T16:12:10.446Z",
-      "daysElapsed": 101,
+      "daysElapsed": 102,
       "stage": "Expired / Unconnected (7+ days)",
       "status": "SENT",
       "followUpStatus": "Re-target via InMail / Email"

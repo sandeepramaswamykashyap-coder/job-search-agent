@@ -16,24 +16,45 @@ echo "Timestamp: $(date)"
 echo "Directory: $PROJECT_DIR"
 echo "======================================================================"
 
-# 1. Kill ALL stale processes
+# 1. Kill ALL stale processes (SIGTERM then SIGKILL so none survive)
 echo "🧹 [1/4] Killing all stale engines & locks..."
 if [ -f "$PROJECT_DIR/watchdog.pid" ]; then
   OLD_WD_PID=$(cat "$PROJECT_DIR/watchdog.pid" 2>/dev/null)
   [ -n "$OLD_WD_PID" ] && kill -9 "$OLD_WD_PID" 2>/dev/null
 fi
-pkill -f "caffeinate -s -i -d" 2>/dev/null
-pkill -f "live_continuous_submission_engine.js" 2>/dev/null
-pkill -f "run_visible_portals.js" 2>/dev/null
-pkill -f "visible_tier1_desktop_runner.js" 2>/dev/null
-pkill -f "inbox_auto_cleaner.js" 2>/dev/null
-pkill -f "inbox_auto_cleaner.py" 2>/dev/null
-pkill -f "undelivered_email_cleaner.py" 2>/dev/null
-pkill -f "scheduler.js" 2>/dev/null
-pkill -f "watchdog.js" 2>/dev/null
-pkill -f "job-search-agent/.playwright-browsers" 2>/dev/null
+for PATTERN in \
+  "caffeinate -s -i -d" \
+  "live_continuous_submission_engine.js" \
+  "run_visible_portals.js" \
+  "visible_tier1_desktop_runner.js" \
+  "inbox_auto_cleaner.js" \
+  "inbox_auto_cleaner.py" \
+  "undelivered_email_cleaner.py" \
+  "scheduler.js" \
+  "watchdog.js" \
+  "job-search-agent/.playwright-browsers" \
+  "job-search-agent/.browser_session"
+do
+  pkill -f "$PATTERN" 2>/dev/null
+done
+sleep 1
+for PATTERN in \
+  "caffeinate -s -i -d" \
+  "live_continuous_submission_engine.js" \
+  "run_visible_portals.js" \
+  "visible_tier1_desktop_runner.js" \
+  "inbox_auto_cleaner.js" \
+  "inbox_auto_cleaner.py" \
+  "undelivered_email_cleaner.py" \
+  "scheduler.js" \
+  "watchdog.js" \
+  "job-search-agent/.playwright-browsers" \
+  "job-search-agent/.browser_session"
+do
+  pkill -9 -f "$PATTERN" 2>/dev/null
+done
 find . -name "SingletonLock" -delete 2>/dev/null
-sleep 2
+sleep 1
 
 # 2. Prevent macOS sleep
 echo "☕ [2/4] Activating macOS caffeinate..."

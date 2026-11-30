@@ -428,11 +428,10 @@ async function main() {
         return page;
       }
 
-      // 0. Recruiter Lead Mining & Personalized Cold Emails
+      // 0. Recruiter Lead Mining & Personalized Cold Emails (mineAndQueueRecruiterLeads already triggers processOutreachQueue)
       try {
         console.log('\n[VisibleRunner] 📧 Triggering autonomous recruiter lead mining & cold emails...');
         await mineAndQueueRecruiterLeads();
-        await processOutreachQueue();
       } catch (e) {
         console.warn(`[VisibleRunner] Lead miner step notice: ${e.message}`);
       }

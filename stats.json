@@ -1,7 +1,7 @@
 {
-  "jobsScanned": 6380,
-  "applicationsSubmitted": 803,
-  "totalVerifiedInHistory": 803,
+  "jobsScanned": 6644,
+  "applicationsSubmitted": 807,
+  "totalVerifiedInHistory": 807,
   "portalBreakdown": {
     "direct_portal_ashby": 357,
     "weworkremotely": 36,
@@ -11,42 +11,10 @@
     "iimjobs": 187,
     "ashby": 49,
     "unconfirmed": 59,
-    "naukri": 87,
+    "naukri": 91,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Elevenlabs",
-      "title": "Head of Public Sector, US",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/b43e388f-f204-41c5-a2bc-ee3bc1281e39",
-      "time": "2026-11-19T05:06:15.334Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Elevenlabs",
-      "title": "Head of Public Sector, US",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/b43e388f-f204-41c5-a2bc-ee3bc1281e39",
-      "time": "2026-11-19T05:06:15.464Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Elevenlabs",
-      "title": "Head of Strategic Pursuits",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/a1dba952-6682-431c-ac7f-a40b5d4f9ccb",
-      "time": "2026-11-19T05:06:41.762Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Elevenlabs",
-      "title": "Head of Strategic Pursuits",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/a1dba952-6682-431c-ac7f-a40b5d4f9ccb",
-      "time": "2026-11-19T05:06:41.833Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Elevenlabs",
       "title": "Company Operations Lead",
@@ -4014,10 +3982,42 @@
       "url": "https://jobs.ashbyhq.com/uipath/098f64f3-3623-4790-b2a0-c71a01271d7f",
       "time": "2026-11-30T16:03:40.416Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "Accenture",
+      "title": "Mobilization Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T16:26:38.384Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "GE VERNOVA",
+      "title": "Senior Product Manager - AI",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T16:27:18.552Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Leading Client",
+      "title": "Finance & Accounting Operations Leader",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T16:29:23.657Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "EY",
+      "title": "GMx - MS Transition Lead - F&A Sr Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T16:30:41.205Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-30T16:09:05.636Z",
-  "lastUpdated": "30/11/2026, 9:39:05 pm",
+  "lastSyncedAt": "2026-11-30T16:30:41.223Z",
+  "lastUpdated": "30/11/2026, 10:00:41 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
