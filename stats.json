@@ -1,28 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 726,
-  "totalVerifiedInHistory": 726,
+  "applicationsSubmitted": 727,
+  "totalVerifiedInHistory": 727,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 185,
+    "iimjobs": 186,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 45,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Openai",
-      "title": "Account Director, Startups | New Business",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/openai/50053f7b-c154-45af-b497-3298c826a15f",
-      "time": "2026-11-19T04:56:10.935Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Perplexity",
       "title": "Head of Pipeline Operations",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/service-delivery-consultant-manufacturing-1730160?ref=sp&jobPos=15",
       "time": "2026-11-30T02:03:48.693Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Infrastructure Service Delivery Manager - IT",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/infrastructure-service-delivery-manager-it-1729386?ref=sp&jobPos=16",
+      "time": "2026-11-30T02:41:04.429Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-30T02:03:48.707Z",
-  "lastUpdated": "30/11/2026, 7:33:48 am",
+  "lastSyncedAt": "2026-11-30T02:41:04.497Z",
+  "lastUpdated": "30/11/2026, 8:11:04 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
