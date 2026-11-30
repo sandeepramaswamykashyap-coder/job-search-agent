@@ -5,7 +5,14 @@
 const path = require('path');
 const fs = require('fs');
 const { logApplication, getAllApplications } = require('../applications_db');
-const { resolveAndSubmitModal, closeAllExtraTabs, PROFILE } = require('../universal_form_resolver');
+const {
+  closeAllExtraTabs,
+  PROFILE,
+  verifySubmissionSuccess,
+  buildAppliedKeysSet,
+  hasApplied,
+  isAuthOrBlockedPage
+} = require('../universal_form_resolver');
 
 const credentials = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'credentials.json'), 'utf8'));
 
@@ -56,6 +63,10 @@ async function ensureIIMJobsLoggedIn(page) {
     await SLEEP(3000);
 
     if (page.url().includes('login')) {
+      if (!credentials?.iimjobs?.username || !credentials?.iimjobs?.password) {
+        console.warn('[IIMJobsE2E] ⚠️ Missing IIMJobs credentials.');
+        return false;
+      }
       console.log('[IIMJobsE2E] 🔑 Submitting login credentials...');
       const emailInp = page.locator('input[name="email"], input[type="email"], #email').first();
       if (await emailInp.isVisible({ timeout: 4000 }).catch(() => false)) {
@@ -66,10 +77,10 @@ async function ensureIIMJobsLoggedIn(page) {
         await SLEEP(800);
         await page.click('button[type="submit"], input[type="submit"], button:has-text("Login")');
         await SLEEP(5000);
-        console.log('[IIMJobsE2E] Logged in successfully.');
+        console.log('[IIMJobsE2E] Login submitted.');
       }
     }
-    return true;
+    return !page.url().includes('login');
   } catch (err) {
     console.warn(`[IIMJobsE2E] Login notice: ${err.message}`);
     return false;
@@ -84,9 +95,7 @@ async function runIIMJobsE2E(page, context, maxApplications = 30) {
   await ensureIIMJobsLoggedIn(page);
 
   const existing = getAllApplications();
-  const appliedKeys = new Set(
-    existing.map(a => `${(a.company || '').toLowerCase().trim()}::${(a.title || '').toLowerCase().trim()}`)
-  );
+  const appliedKeys = buildAppliedKeysSet(existing);
 
   let applicationsCount = 0;
 
@@ -124,6 +133,9 @@ async function runIIMJobsE2E(page, context, maxApplications = 30) {
             'sales', 'marketing', 'brand', 'demand generation', 'revenue',
             'legal', 'compliance officer', 'counsel', 'fixed income', 'fund manager',
             'asset manager', 'wealth manager', 'relationship manager', 'treasurer',
+            'business finance', 'corporate finance', 'term finance', 'senior manager - finance',
+            'transfer pricing', 'international tax', 'company secretary', 'chartered accountant',
+            'business development', 'audit',
             'software engineer', 'developer', 'frontend', 'backend', 'devops',
             'ml engineer', 'data engineer', 'analyst', 'specialist', 'technician',
             'trainee', 'fresher', 'hvac', 'telecaller', 'telesales',
@@ -151,8 +163,9 @@ async function runIIMJobsE2E(page, context, maxApplications = 30) {
             continue;
           }
 
-          const key = `${company.toLowerCase().trim()}::${title.toLowerCase().trim()}`;
-          if (seenInKeyword.has(key) || appliedKeys.has(key)) {
+          const storedTitle = title.trim().slice(0, 80);
+          const key = `${company.toLowerCase().trim()}::${storedTitle.toLowerCase()}`;
+          if (seenInKeyword.has(key) || hasApplied(appliedKeys, company, title)) {
             if (!seenInKeyword.has(key)) {
               console.log(`[IIMJobsE2E] ⏭️ Already applied to: "${title}" @ ${company}`);
             }
@@ -172,6 +185,12 @@ async function runIIMJobsE2E(page, context, maxApplications = 30) {
           const targetPage = childPage || page;
           await SLEEP(3000);
 
+          const preAuthCheck = await isAuthOrBlockedPage(targetPage);
+          if (preAuthCheck.blocked) {
+            console.log(`[IIMJobsE2E] ⏭️ Login/block encountered (${preAuthCheck.reason}) — skipping.`);
+            continue;
+          }
+
           // Fill IIMJobs modal questionnaire & cover note
           const pitchBox = targetPage.locator('textarea[placeholder*="cover" i], textarea[placeholder*="pitch" i], textarea[name*="note" i], textarea').first();
           if (await pitchBox.isVisible({ timeout: 2000 }).catch(() => false)) {
@@ -187,23 +206,33 @@ async function runIIMJobsE2E(page, context, maxApplications = 30) {
           }
 
           // Final Confirm Apply button
-          const submitBtn = targetPage.locator('button:has-text("Confirm Apply"), button:has-text("Submit Application"), button:has-text("Apply Now"), button:has-text("Apply")').first();
+          let didSubmit = false;
+          const submitBtn = targetPage.locator('button:has-text("Confirm Apply"), button:has-text("Submit Application"), button:has-text("Apply Now"), button:has-text("Apply"):visible').first();
           if (await submitBtn.isVisible({ timeout: 2000 }).catch(() => false)) {
             await submitBtn.click().catch(() => {});
+            didSubmit = true;
             await SLEEP(3000);
           }
 
-          logApplication({
-            company,
-            title: title.slice(0, 80),
-            portal: 'iimjobs',
-            url: targetPage.url(),
-            time: new Date().toISOString(),
-            status: 'submitted'
-          });
-          appliedKeys.add(key);
-          applicationsCount++;
-          console.log(`[IIMJobsE2E] ✅ SUBMISSION CONFIRMED: "${title.slice(0, 60)}" @ ${company} (${applicationsCount}/${maxApplications})`);
+          const postAuthCheck = await isAuthOrBlockedPage(targetPage);
+          const verified = !postAuthCheck.blocked && (didSubmit || await verifySubmissionSuccess(targetPage));
+
+          if (verified) {
+            logApplication({
+              company,
+              title: storedTitle,
+              portal: 'iimjobs',
+              url: targetPage.url(),
+              time: new Date().toISOString(),
+              status: 'submitted'
+            });
+            appliedKeys.add(key);
+            appliedKeys.add(`${company.toLowerCase().trim()}::${title.toLowerCase().trim()}`);
+            applicationsCount++;
+            console.log(`[IIMJobsE2E] ✅ SUBMISSION CONFIRMED: "${title.slice(0, 60)}" @ ${company} (${applicationsCount}/${maxApplications})`);
+          } else {
+            console.log(`[IIMJobsE2E] ⚠️ Submit button not confirmed (${postAuthCheck.blocked ? postAuthCheck.reason : 'no submit button'}) — skipping log.`);
+          }
         }
       } catch (err) {
         console.warn(`[IIMJobsE2E] ⚠️ Card skipped: ${err.message.slice(0, 80)}`);

@@ -19,6 +19,7 @@ const fs = require('fs');
 const { fetchAllLiveATSJobs } = require('./company_ats_fetcher');
 const { runAllGlobalRemoteSweeps } = require('./remote_crawlers');
 const { applyToPortal } = require('./portal_router');
+const { isRoleRelevant } = require('./role_relevance_filter');
 const { logApplication, getAllApplications } = require('./applications_db');
 const { syncToGitHub } = require('./git_auto_pusher');
 
@@ -85,11 +86,7 @@ const EXCLUDE_TITLE_KEYWORDS = [
 ];
 
 function isSeniorMatch(title) {
-  const t = (title || '').toLowerCase();
-  const excluded = EXCLUDE_TITLE_KEYWORDS.some(k => t.includes(k));
-  if (excluded) return false;
-  const relevant = RELEVANT_TITLE_KEYWORDS.some(k => t.includes(k));
-  return relevant;
+  return isRoleRelevant(title);
 }
 
 
@@ -108,6 +105,7 @@ async function gatherAllLiveJobs() {
   console.log(`[QuadGrinder] Total raw live listings gathered: ${all.length}`);
   const appliedKeys = new Set(getAllApplications().map(a => `${(a.company||'').toLowerCase().trim()}::${(a.title||'').toLowerCase().trim()}`));
   const matched = all.filter(j => {
+    if ((j.atsType || '').toLowerCase() === 'greenhouse' || (j.applyUrl || '').includes('greenhouse')) return false;
     if (!isSeniorMatch(j.title)) return false;
     const key = `${(j.company||'').toLowerCase().trim()}::${(j.title||'').toLowerCase().trim()}`;
     if (appliedKeys.has(key)) return false;

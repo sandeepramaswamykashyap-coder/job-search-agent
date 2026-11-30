@@ -18,27 +18,31 @@ echo "======================================================================"
 
 # 1. Kill ALL stale processes
 echo "🧹 [1/4] Killing all stale engines & locks..."
+if [ -f "$PROJECT_DIR/watchdog.pid" ]; then
+  OLD_WD_PID=$(cat "$PROJECT_DIR/watchdog.pid" 2>/dev/null)
+  [ -n "$OLD_WD_PID" ] && kill -9 "$OLD_WD_PID" 2>/dev/null
+fi
 pkill -f "caffeinate -s -i -d" 2>/dev/null
 pkill -f "live_continuous_submission_engine.js" 2>/dev/null
 pkill -f "run_visible_portals.js" 2>/dev/null
 pkill -f "inbox_auto_cleaner.js" 2>/dev/null
 pkill -f "scheduler.js" 2>/dev/null
 pkill -f "watchdog.js" 2>/dev/null
+pkill -f "job-search-agent/.playwright-browsers" 2>/dev/null
 find . -name "SingletonLock" -delete 2>/dev/null
 sleep 2
 
 # 2. Prevent macOS sleep
 echo "☕ [2/4] Activating macOS caffeinate..."
-nohup caffeinate -s -i -d > /dev/null 2>&1 &
+nohup caffeinate -s -i -d < /dev/null > /dev/null 2>&1 &
 
 # 3. Set Playwright path
 echo "🎭 [3/4] Configuring Playwright browser environment..."
 export PLAYWRIGHT_BROWSERS_PATH="$PROJECT_DIR/.playwright-browsers"
 
-# 4. Launch Watchdog (manages ALL other engines + auto-restarts on crash)
+# 4. Launch Watchdog in detached daemon mode (survives subshell exit)
 echo "🐕 [4/4] Launching Self-Healing Watchdog (manages all engines)..."
-nohup node watchdog.js > "$PROJECT_DIR/watchdog.log" 2>&1 &
-WATCHDOG_PID=$!
+WATCHDOG_PID=$(node "$PROJECT_DIR/watchdog.js" --daemon)
 
 sleep 4
 

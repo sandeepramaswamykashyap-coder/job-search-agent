@@ -5,7 +5,14 @@
 const path = require('path');
 const fs = require('fs');
 const { logApplication, getAllApplications } = require('../applications_db');
-const { resolveAndSubmitModal, closeAllExtraTabs, verifySubmissionSuccess } = require('../universal_form_resolver');
+const {
+  resolveAndSubmitModal,
+  closeAllExtraTabs,
+  verifySubmissionSuccess,
+  buildAppliedKeysSet,
+  hasApplied,
+  isAuthOrBlockedPage
+} = require('../universal_form_resolver');
 
 const CV_PATH = path.join(__dirname, '..', 'Sandeep_Kashyap.pdf');
 const credentials = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'credentials.json'), 'utf8'));
@@ -87,6 +94,10 @@ async function ensureNaukriLoggedIn(page) {
     await SLEEP(3000);
 
     if (page.url().includes('login') || page.url().includes('nlogin')) {
+      if (!credentials?.naukri?.username || !credentials?.naukri?.password) {
+        console.warn('[NaukriE2E] ⚠️ Missing Naukri credentials.');
+        return false;
+      }
       console.log('[NaukriE2E] 🔑 Entering credentials...');
       // Naukri has changed login UI — try all known selectors in order
       const userSelectors = [
@@ -122,7 +133,7 @@ async function ensureNaukriLoggedIn(page) {
         console.warn('[NaukriE2E] ⚠️ No login field found — Naukri UI may have changed again.');
       }
     }
-    return true;
+    return !(page.url().includes('login') || page.url().includes('nlogin'));
   } catch (err) {
     console.warn(`[NaukriE2E] Login check notice: ${err.message}`);
     return false;
@@ -156,9 +167,7 @@ async function runNaukriE2E(page, context, maxApplications = 50) {
   await refreshNaukriCV(page);
 
   const existing = getAllApplications();
-  const appliedKeys = new Set(
-    existing.map(a => `${(a.company || '').toLowerCase().trim()}::${(a.title || '').toLowerCase().trim()}`)
-  );
+  const appliedKeys = buildAppliedKeysSet(existing);
 
   let applicationsCount = 0;
 
@@ -215,7 +224,7 @@ async function runNaukriE2E(page, context, maxApplications = 50) {
         }
 
         const key = `${company.toLowerCase().trim()}::${title.toLowerCase().trim()}`;
-        if (seenInRole.has(key) || appliedKeys.has(key)) {
+        if (seenInRole.has(key) || hasApplied(appliedKeys, company, title)) {
           if (!seenInRole.has(key)) {
             console.log(`[NaukriE2E] ⏭️ Already applied to: "${title}" @ ${company}`);
           }
@@ -251,19 +260,24 @@ async function runNaukriE2E(page, context, maxApplications = 50) {
 
           // Handle dynamic questionnaire / stepper modal
           const submitted = await resolveAndSubmitModal(targetPage, { company, title });
+          const authCheck = await isAuthOrBlockedPage(targetPage);
+          const verified = !authCheck.blocked && (submitted || await verifySubmissionSuccess(targetPage));
 
-          // Log application
-          logApplication({
-            company,
-            title,
-            portal: 'naukri',
-            url: targetPage.url(),
-            time: new Date().toISOString(),
-            status: 'submitted'
-          });
-          appliedKeys.add(key);
-          applicationsCount++;
-          console.log(`[NaukriE2E] ✅ SUBMISSION CONFIRMED: "${title}" @ ${company} (Progress: ${applicationsCount}/${maxApplications})`);
+          if (verified) {
+            logApplication({
+              company,
+              title,
+              portal: 'naukri',
+              url: targetPage.url(),
+              time: new Date().toISOString(),
+              status: 'submitted'
+            });
+            appliedKeys.add(key);
+            applicationsCount++;
+            console.log(`[NaukriE2E] ✅ SUBMISSION CONFIRMED: "${title}" @ ${company} (Progress: ${applicationsCount}/${maxApplications})`);
+          } else {
+            console.log(`[NaukriE2E] ⚠️ Apply not confirmed (${authCheck.blocked ? authCheck.reason : 'no confirmation'}) — not logging: "${title}" @ ${company}`);
+          }
         }
       } catch (err) {
         console.warn(`[NaukriE2E] ⚠️ Card skipped: ${err.message.slice(0, 80)}`);

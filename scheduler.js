@@ -196,8 +196,11 @@ function updateReportState(type, dateStr) {
   fs.writeFileSync(REPORT_STATE_FILE, JSON.stringify(state, null, 2), 'utf8');
 }
 
+let isSendingReport = false;
+
 function scheduleDailyReport() {
   setInterval(async () => {
+    if (isSendingReport) return;
     const now = new Date();
     // Convert to IST (UTC + 5:30)
     const utcTime = now.getTime() + (now.getTimezoneOffset() * 60000);
@@ -208,6 +211,7 @@ function scheduleDailyReport() {
 
     // STRICT USER DIRECTIVE: Send ONLY 1 email daily to Sandeep at 8:00 PM IST
     if (istHour >= 20 && reportState.lastEveningReportDate !== todayStr) {
+      isSendingReport = true;
       log("⏰ Triggering Single Daily 8:00 PM IST Master Executive Report...");
       try {
         await processOutreachQueue().catch(() => {});
@@ -215,12 +219,13 @@ function scheduleDailyReport() {
         const delivered = await sendSessionReport('evening');
         if (delivered) {
           log("✅ Single Daily 8:00 PM IST Executive Report dispatched successfully.");
-          updateReportState('evening', todayStr);
         } else {
-          log("⚠️ Daily 8 PM Executive Report failed to dispatch. Will retry on next check.");
+          log("ℹ️ Daily 8 PM Executive Report skipped or not dispatched yet.");
         }
       } catch (err) {
         log(`Failed to dispatch 8 PM report: ${err.message}`);
+      } finally {
+        isSendingReport = false;
       }
     }
   }, 60 * 1000); // Check every minute

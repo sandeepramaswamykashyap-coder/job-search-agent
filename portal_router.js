@@ -17,6 +17,7 @@
  */
 
 const path = require('path');
+const fs = require('fs');
 process.env.PLAYWRIGHT_BROWSERS_PATH = path.join(__dirname, '.playwright-browsers');
 const { chromium } = require('playwright');
 
@@ -201,8 +202,14 @@ async function runPortalApplicationCycle(jobQueue = null, dailyLimit = DAILY_POR
     return [];
   }
 
+  const portalsSessionDir = path.join(__dirname, '.browser_session_portals');
+  const lockPath = path.join(portalsSessionDir, 'SingletonLock');
+  if (fs.existsSync(lockPath)) {
+    try { fs.unlinkSync(lockPath); } catch (_) {}
+  }
+
   let browser = await chromium.launchPersistentContext(
-    path.join(__dirname, '.browser_session_portals'),
+    portalsSessionDir,
     {
       headless: true,
       slowMo: 300,

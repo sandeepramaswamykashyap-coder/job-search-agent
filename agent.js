@@ -472,6 +472,10 @@ async function runAgentCycle({ refreshCVOnly, stats, forceHeaded }) {
   
   // Use persistent context to reuse logins/cookies
   const userDataDir = path.join(__dirname, '.browser_session');
+  const lockPath = path.join(userDataDir, 'SingletonLock');
+  if (fs.existsSync(lockPath)) {
+    try { fs.unlinkSync(lockPath); } catch (_) {}
+  }
   const isHeadless = !forceHeaded;
   console.log(`[Agent] Browser mode: ${isHeadless ? '100% Silent Background (Headless)' : 'Visible Window (Headed)'}`);
 

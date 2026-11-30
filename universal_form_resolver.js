@@ -378,15 +378,141 @@ async function resolveAndSubmitModal(page, options = {}) {
 }
 
 /**
+ * Builds a normalized deduplication Set containing both full titles and 80-char prefixes
+ * so drivers with truncated history entries stay consistent.
+ */
+function buildAppliedKeysSet(records) {
+  const keys = new Set();
+  for (const a of records || []) {
+    const company = (a.company || '').toLowerCase().trim();
+    const title = (a.title || '').toLowerCase().trim();
+    if (!company || !title) continue;
+    keys.add(`${company}::${title}`);
+    keys.add(`${company}::${title.slice(0, 80).trim()}`);
+  }
+  return keys;
+}
+
+/**
+ * Checks whether a company/title pair has already been applied to.
+ */
+function hasApplied(appliedKeys, company, title) {
+  const c = (company || '').toLowerCase().trim();
+  const t = (title || '').toLowerCase().trim();
+  if (!c || !t) return false;
+  return appliedKeys.has(`${c}::${t}`) || appliedKeys.has(`${c}::${t.slice(0, 80).trim()}`);
+}
+
+/**
+ * Detects login/auth redirects and anti-bot/Cloudflare/WAF blocks without attempting bypass.
+ */
+async function isAuthOrBlockedPage(page) {
+  try {
+    const url = (page.url() || '').toLowerCase();
+    if (/(\/login|\/nlogin|\/signin|\/sign-in|\/sign-out|\/auth\b|\/uas\/login|\/checkpoint|\/authwall|\/rio\/sign-out|\/rio\/login)/.test(url)) {
+      return { blocked: true, reason: `auth_redirect (${page.url()})` };
+    }
+    const title = (await page.title().catch(() => '')).toLowerCase();
+    if (title.includes('just a moment') || title.includes('access denied') || title.includes('blocked')) {
+      return { blocked: true, reason: `anti_bot_or_block (${title})` };
+    }
+    const body = (await page.innerText('body').catch(() => '')).slice(0, 1200).toLowerCase();
+    if (
+      body.includes('performing security verification') ||
+      body.includes('you have been blocked') ||
+      body.includes("you don't have permission to access") ||
+      body.includes('verify you are human')
+    ) {
+      return { blocked: true, reason: 'anti_bot_challenge' };
+    }
+  } catch (_) {}
+  return { blocked: false, reason: null };
+}
+
+/**
+ * Checks whether a LinkedIn URL represents an authenticated session (ignoring ?session_redirect= query params).
+ */
+function isLinkedInAuthenticatedUrl(rawUrl) {
+  try {
+    const parsed = new URL(rawUrl);
+    const p = parsed.pathname.toLowerCase();
+    if (p.startsWith('/login') || p.startsWith('/uas/') || p.startsWith('/checkpoint') || p.startsWith('/authwall')) {
+      return false;
+    }
+    return /^\/(feed|jobs|mynetwork|in\/|search\/)/.test(p);
+  } catch (_) {
+    return false;
+  }
+}
+
+/**
+ * Shared LinkedIn login helper supporting current visible email/password fields and checkpoint detection.
+ */
+async function ensureLinkedInLoggedIn(page, credentials, tag = 'LinkedIn') {
+  try {
+    console.log(`[${tag}] 🌐 Checking LinkedIn session status...`);
+    await page.goto('https://www.linkedin.com/feed/', { waitUntil: 'domcontentloaded', timeout: 35000 });
+    await SLEEP(3500);
+
+    const blockCheck = await isAuthOrBlockedPage(page);
+    if (blockCheck.blocked && blockCheck.reason.startsWith('anti_bot')) {
+      console.warn(`[${tag}] ⚠️ Security verification detected (${blockCheck.reason}). Skipping without bypass.`);
+      return false;
+    }
+
+    if (isLinkedInAuthenticatedUrl(page.url())) {
+      console.log(`[${tag}] ✅ Verified LinkedIn session active.`);
+      return true;
+    }
+
+    if (!credentials?.linkedin?.username || !credentials?.linkedin?.password) {
+      console.warn(`[${tag}] ⚠️ Missing LinkedIn credentials in credentials.json.`);
+      return false;
+    }
+
+    if (page.url().includes('/login') || page.url().includes('/uas/')) {
+      console.log(`[${tag}] 🔑 Logging in to LinkedIn...`);
+      const userInp = page.locator('input[type="email"]:visible, #username:visible, input[name="session_key"]:visible').first();
+      if (await userInp.isVisible({ timeout: 5000 }).catch(() => false)) {
+        await userInp.fill(credentials.linkedin.username);
+        await SLEEP(800);
+        const passInp = page.locator('input[type="password"]:visible, #password:visible, input[name="session_password"]:visible').first();
+        await passInp.fill(credentials.linkedin.password);
+        await SLEEP(800);
+        const signInBtn = page.locator('button:has-text("Sign in"):visible, button[type="submit"]:visible').first();
+        await signInBtn.click().catch(() => {});
+        await page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 25000 }).catch(() => {});
+        await SLEEP(4500);
+      }
+    }
+
+    if (isLinkedInAuthenticatedUrl(page.url())) {
+      console.log(`[${tag}] ✅ Verified LinkedIn session active.`);
+      return true;
+    }
+
+    console.warn(`[${tag}] ⚠️ LinkedIn login did not reach feed (current URL: ${page.url()}). May need manual sign-in/2FA in visible browser.`);
+    return false;
+  } catch (err) {
+    console.warn(`[${tag}] Login notice: ${err.message}`);
+    return false;
+  }
+}
+
+/**
  * Checks for application confirmation / success indicators
  */
 async function verifySubmissionSuccess(page) {
   try {
+    const authCheck = await isAuthOrBlockedPage(page);
+    if (authCheck.blocked) return false;
+
     const pageText = await page.innerText('body').catch(() => '');
     const successKeywords = [
       'application submitted', 'successfully applied', 'application sent',
       'your application was sent', 'applied successfully', 'thank you for applying',
-      'we have received your application', 'already applied', 'application has been submitted'
+      'we have received your application', 'already applied', 'application has been submitted',
+      'you have applied', 'application received'
     ];
 
     for (const kw of successKeywords) {
@@ -396,7 +522,7 @@ async function verifySubmissionSuccess(page) {
     }
 
     // Check for success dialogs or badges
-    const badge = page.locator('.success, .applied, [class*="success"], [class*="applied-badge"], .artdeco-inline-feedback--success').first();
+    const badge = page.locator('.success, .applied, [class*="success"], [class*="applied-badge"], .artdeco-inline-feedback--success, button:has-text("Applied"):visible').first();
     if (await badge.isVisible({ timeout: 1500 }).catch(() => false)) {
       return true;
     }
@@ -409,5 +535,10 @@ module.exports = {
   closeAllExtraTabs,
   resolveIndianQuestionnaire,
   resolveAndSubmitModal,
-  verifySubmissionSuccess
+  verifySubmissionSuccess,
+  buildAppliedKeysSet,
+  hasApplied,
+  isAuthOrBlockedPage,
+  isLinkedInAuthenticatedUrl,
+  ensureLinkedInLoggedIn
 };

@@ -26,6 +26,7 @@ const credentials = JSON.parse(fs.readFileSync(path.join(__dirname, 'credentials
 const { logApplication, getAllApplications } = require('./applications_db');
 const { applyToPortal } = require('./portal_router');
 const { fetchAllLiveATSJobs } = require('./company_ats_fetcher');
+const { isRoleRelevant } = require('./role_relevance_filter');
 const { syncToGitHub } = require('./git_auto_pusher');
 const { runNaukriE2E } = require('./portal_drivers/naukri_e2e');
 const { runIIMJobsE2E } = require('./portal_drivers/iimjobs_e2e');
@@ -42,7 +43,10 @@ const { sendSessionReport, getReportState, updateReportState } = require('./repo
 const CV_PATH = path.join(__dirname, 'Sandeep_Kashyap.pdf');
 const SESSION_DIR = path.join(__dirname, '.browser_session_visible');
 
+let isSendingVisibleReport = false;
+
 async function checkAndDispatchScheduledReport() {
+  if (isSendingVisibleReport) return;
   const now = new Date();
   const utcTime = now.getTime() + (now.getTimezoneOffset() * 60000);
   const istTime = new Date(utcTime + (3600000 * 5.5));
@@ -53,6 +57,7 @@ async function checkAndDispatchScheduledReport() {
   // STRICT USER DIRECTIVE: Send ONLY 1 email daily to Sandeep at 8:00 PM IST.
   // Window: 8:00 PM IST (20:00) onwards until midnight
   if (istHour >= 20 && reportState.lastEveningReportDate !== todayStr) {
+    isSendingVisibleReport = true;
     console.log('\n⏰ [VisibleRunner] Triggering Single Daily 8:00 PM IST Executive Report...');
     try {
       const delivered = await sendSessionReport('evening');
@@ -61,6 +66,8 @@ async function checkAndDispatchScheduledReport() {
       }
     } catch (err) {
       console.warn(`[VisibleRunner] Daily 8 PM report notice: ${err.message}`);
+    } finally {
+      isSendingVisibleReport = false;
     }
   }
 }
@@ -327,12 +334,6 @@ async function runVisibleCorporateGrind(page, context) {
   console.log('======================================================================');
 
   const jobs = await fetchAllLiveATSJobs();
-  const SENIOR_KEYWORDS = [
-    'senior manager', 'senior operations manager',
-    'program manager', 'technical program manager', 'tpm', 'delivery manager',
-    'transformation', 'director', 'vice president', 'vp', 'operations manager',
-    'product manager', 'lead', 'bizops', 'chief of staff'
-  ];
 
   const existing = getAllApplications();
   const appliedKeys = new Set(
@@ -340,18 +341,16 @@ async function runVisibleCorporateGrind(page, context) {
   );
 
   const matched = jobs.filter(j => {
-    const t = (j.title || '').toLowerCase();
     const loc = (j.location || '').toLowerCase();
     const isNotGreenhouse = (j.atsType || '').toLowerCase() !== 'greenhouse';
-    const isSenior = SENIOR_KEYWORDS.some(k => t.includes(k)) && !/intern|junior|graduate/i.test(t);
-    const isIndiaOrRemote = !loc || /india|bengaluru|bangalore|remote|anywhere|flexible/i.test(loc) && !/san francisco|new york|california|london|tokyo|berlin|sydney|seattle|austin|toronto/i.test(loc);
+    const isIndiaOrRemote = !loc || (/india|bengaluru|bangalore|remote|anywhere|flexible/i.test(loc) && !/san francisco|new york|california|london|tokyo|berlin|sydney|seattle|austin|toronto/i.test(loc));
     const key = `${(j.company || '').toLowerCase().trim()}::${(j.title || '').toLowerCase().trim()}`;
-    return isNotGreenhouse && isSenior && isIndiaOrRemote && !appliedKeys.has(key);
+    return isNotGreenhouse && isRoleRelevant(j.title) && isIndiaOrRemote && !appliedKeys.has(key);
   });
 
-  console.log(`[DirectCorporate] ${matched.length} fresh unapplied senior leadership openings in India/Remote queued (Greenhouse excluded for fast responses).`);
+  console.log(`[DirectCorporate] ${matched.length} fresh unapplied relevant leadership openings in India/Remote queued (Greenhouse excluded for fast responses).`);
 
-  for (const job of matched.slice(0, 5)) {
+  for (const job of matched.slice(0, 15)) {
     console.log(`\n[VisibleApply] 🖥️ Processing: "${job.title}" @ ${job.company} (${job.atsType})`);
     console.log(`[VisibleApply] URL: ${job.applyUrl}`);
 
@@ -359,14 +358,6 @@ async function runVisibleCorporateGrind(page, context) {
       const res = await applyToPortal(page, context, job);
       if (res && res.success) {
         console.log(`[VisibleApply] ✅ SUBMISSION CONFIRMED: "${job.title}" @ ${job.company}`);
-        logApplication({
-          company: job.company,
-          title: job.title,
-          portal: res.atsType || job.atsType,
-          url: job.applyUrl,
-          time: new Date().toISOString(),
-          status: 'submitted'
-        });
       }
     } catch (err) {
       console.log(`[VisibleApply] ⚠️ Error: ${err.message.slice(0, 80)}`);

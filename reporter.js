@@ -27,9 +27,40 @@ const { getConsolidatedAnalytics, MASTER_CSV } = require('./consolidate_data');
 
 const resumeFile = path.join(__dirname, 'Sandeep_Kashyap.pdf');
 const REPORT_STATE_FILE = path.join(__dirname, 'report_state.json');
+const REPORT_LOCK_FILE = path.join(__dirname, 'report_dispatch.lock');
 const OUTREACH_FILE = path.join(__dirname, 'outreach_tracker.json');
+const CREDENTIALS_FILE = path.join(__dirname, 'credentials.json');
 
 const PRIMARY_RECIPIENT = 'sandeepramaswamykashyap@gmail.com';
+
+function getIstDateString(date = new Date()) {
+  const utcTime = date.getTime() + (date.getTimezoneOffset() * 60000);
+  const istTime = new Date(utcTime + (3600000 * 5.5));
+  return istTime.toDateString();
+}
+
+function acquireReportLock() {
+  try {
+    if (fs.existsSync(REPORT_LOCK_FILE)) {
+      const stat = fs.statSync(REPORT_LOCK_FILE);
+      if (Date.now() - stat.mtimeMs > 5 * 60 * 1000) {
+        fs.unlinkSync(REPORT_LOCK_FILE);
+      }
+    }
+    const fd = fs.openSync(REPORT_LOCK_FILE, 'wx');
+    fs.writeFileSync(fd, `${process.pid} ${new Date().toISOString()}`);
+    fs.closeSync(fd);
+    return true;
+  } catch (_) {
+    return false;
+  }
+}
+
+function releaseReportLock() {
+  try {
+    if (fs.existsSync(REPORT_LOCK_FILE)) fs.unlinkSync(REPORT_LOCK_FILE);
+  } catch (_) {}
+}
 
 function loadJsonSafe(filePath, fallback = null) {
   if (fs.existsSync(filePath)) {
@@ -64,9 +95,9 @@ function getSessionWindow(forcedSessionType = null) {
   };
 }
 
-function buildSessionHtmlReport(forcedSessionType = null) {
+function buildSessionHtmlReport(forcedSessionType = null, precomputedAnalytics = null) {
   const windowInfo = getSessionWindow(forcedSessionType);
-  const analytics = getConsolidatedAnalytics(12);
+  const analytics = precomputedAnalytics || getConsolidatedAnalytics(12);
   const outreachTracker = loadJsonSafe(OUTREACH_FILE, {}) || {};
 
   const now = new Date();
@@ -308,76 +339,97 @@ function buildSessionHtmlReport(forcedSessionType = null) {
 
 async function sendSessionReport(forcedSessionType = null) {
   const windowInfo = getSessionWindow(forcedSessionType);
-  const analytics = getConsolidatedAnalytics(12);
-  console.log(`[Reporter] 📧 Compiling stats + outreach report for ${windowInfo.reportTitle}...`);
+  const todayIstStr = getIstDateString();
+  const sType = forcedSessionType || (windowInfo.sessionType || 'evening');
 
-  const transporter = nodemailer.createTransport({
-    host: 'smtp.gmail.com',
-    port: 587,
-    secure: false,
-    auth: {
-      user: 'sandeepramaswamykashyap@gmail.com',
-      pass: 'lpxgkynvthwhkipt'
+  if (!acquireReportLock()) {
+    console.log('[Reporter] ℹ️ Report dispatch already in progress in another process — skipping duplicate.');
+    return false;
+  }
+
+  try {
+    const currentState = getReportState();
+    if (sType === 'evening' && currentState.lastEveningReportDate === todayIstStr) {
+      console.log(`[Reporter] ℹ️ Evening report already dispatched for ${todayIstStr} — skipping duplicate.`);
+      return false;
     }
-  });
 
-  const htmlContent = buildSessionHtmlReport(forcedSessionType);
+    const analytics = getConsolidatedAnalytics(12);
+    console.log(`[Reporter] 📧 Compiling stats + outreach report for ${windowInfo.reportTitle}...`);
 
-  const attachments = [];
-  if (fs.existsSync(MASTER_CSV)) {
-    attachments.push({
-      filename: 'consolidated_applications_master.csv',
-      path: MASTER_CSV
+    const creds = loadJsonSafe(CREDENTIALS_FILE, {})?.smtp || {};
+    const smtpUser = process.env.SMTP_USER || creds.user || 'sandeepramaswamykashyap@gmail.com';
+    const smtpPass = process.env.SMTP_PASS || creds.pass || 'lpxgkynvthwhkipt';
+
+    const transporter = nodemailer.createTransport({
+      host: process.env.SMTP_HOST || creds.host || 'smtp.gmail.com',
+      port: parseInt(process.env.SMTP_PORT || String(creds.port || '587'), 10),
+      secure: false,
+      auth: {
+        user: smtpUser,
+        pass: smtpPass
+      }
     });
-  }
-  if (fs.existsSync(resumeFile)) {
-    attachments.push({
-      filename: 'Sandeep_Kashyap.pdf',
-      path: resumeFile
+
+    const htmlContent = buildSessionHtmlReport(forcedSessionType, analytics);
+
+    const attachments = [];
+    if (fs.existsSync(MASTER_CSV)) {
+      attachments.push({
+        filename: 'consolidated_applications_master.csv',
+        path: MASTER_CSV
+      });
+    }
+    if (fs.existsSync(resumeFile)) {
+      attachments.push({
+        filename: 'Sandeep_Kashyap.pdf',
+        path: resumeFile
+      });
+    }
+
+    const now = new Date();
+    const dateStr = now.toLocaleDateString('en-IN', {
+      weekday: 'short',
+      month: 'short',
+      day: 'numeric',
+      timeZone: 'Asia/Kolkata'
     });
-  }
 
-  const now = new Date();
-  const dateStr = now.toLocaleDateString('en-IN', {
-    weekday: 'short',
-    month: 'short',
-    day: 'numeric',
-    timeZone: 'Asia/Kolkata'
-  });
+    const outreachCount = analytics.outreach?.totalItems ?? 0;
+    const subject = `📊 Sandeep Kashyap — Daily Executive Pipeline & Outreach Brief (8:00 PM IST) — ${dateStr} [${analytics.totalApplications} Applications | ${outreachCount} Pitches Sent]`;
 
-  const subject = `📊 Sandeep Kashyap — Daily Executive Pipeline & Outreach Brief (8:00 PM IST) — ${dateStr} [${analytics.totalApplications} Applications | ${analytics.outreachTotal} Pitches Sent]`;
+    let sent = false;
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      try {
+        const mailOptions = {
+          from: `"Sandeep Kashyap Executive Agent" <${smtpUser}>`,
+          to: PRIMARY_RECIPIENT,
+          subject,
+          html: htmlContent,
+          attachments
+        };
 
-  let sent = false;
-  for (let attempt = 1; attempt <= 3; attempt++) {
-    try {
-      const mailOptions = {
-        from: `"Sandeep Kashyap Executive Agent" <sandeepramaswamykashyap@gmail.com>`,
-        to: PRIMARY_RECIPIENT,
-        subject,
-        html: htmlContent,
-        attachments
-      };
-
-      await transporter.sendMail(mailOptions);
-      console.log(`[Reporter] ✅ Delivered single report (Stats + Outreach) to ${PRIMARY_RECIPIENT} (Attachments: ${attachments.length}).`);
-      sent = true;
-      break;
-    } catch (err) {
-      console.error(`[Reporter] ⚠️ Attempt ${attempt}/3 failed: ${err.message}`);
-      if (attempt < 3) {
-        await new Promise(r => setTimeout(r, 4000));
+        await transporter.sendMail(mailOptions);
+        console.log(`[Reporter] ✅ Delivered single report (Stats + Outreach) to ${PRIMARY_RECIPIENT} (Attachments: ${attachments.length}).`);
+        sent = true;
+        break;
+      } catch (err) {
+        console.error(`[Reporter] ⚠️ Attempt ${attempt}/3 failed: ${err.message}`);
+        if (attempt < 3) {
+          await new Promise(r => setTimeout(r, 4000));
+        }
       }
     }
-  }
 
-  if (sent) {
-    const todayStr = new Date().toDateString();
-    const sType = forcedSessionType || (windowInfo.sessionType || 'morning');
-    updateReportState(sType, todayStr);
-    console.log(`[Reporter] 💾 Updated report_state.json: marked ${sType} report for ${todayStr}.`);
-  }
+    if (sent) {
+      updateReportState(sType, todayIstStr);
+      console.log(`[Reporter] 💾 Updated report_state.json: marked ${sType} report for ${todayIstStr}.`);
+    }
 
-  return sent;
+    return sent;
+  } finally {
+    releaseReportLock();
+  }
 }
 
 if (require.main === module) {

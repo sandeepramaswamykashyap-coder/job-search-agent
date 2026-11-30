@@ -5,7 +5,16 @@
 const path = require('path');
 const fs = require('fs');
 const { logApplication, getAllApplications } = require('../applications_db');
-const { resolveAndSubmitModal, closeAllExtraTabs, PROFILE } = require('../universal_form_resolver');
+const { isRoleRelevant } = require('../role_relevance_filter');
+const {
+  resolveAndSubmitModal,
+  closeAllExtraTabs,
+  verifySubmissionSuccess,
+  buildAppliedKeysSet,
+  hasApplied,
+  isAuthOrBlockedPage,
+  ensureLinkedInLoggedIn
+} = require('../universal_form_resolver');
 
 const credentials = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'credentials.json'), 'utf8'));
 
@@ -21,53 +30,19 @@ const LINKEDIN_ROLES = [
   'Head of Operations'
 ];
 
-async function ensureLinkedInLoggedIn(page) {
-  try {
-    console.log('[LinkedInE2E] 🌐 Checking LinkedIn session status...');
-    await page.goto('https://www.linkedin.com/feed/', { waitUntil: 'domcontentloaded', timeout: 35000 });
-    await SLEEP(3500);
-
-    if (page.url().includes('login') || page.url().includes('checkpoint')) {
-      console.log('[LinkedInE2E] 🔑 Logging in to LinkedIn...');
-      const userInp = page.locator('#username, input[name="session_key"]').first();
-      if (await userInp.isVisible({ timeout: 5000 }).catch(() => false)) {
-        await userInp.fill(credentials.linkedin.username);
-        await SLEEP(800);
-        const passInp = page.locator('#password, input[name="session_password"]').first();
-        await passInp.fill(credentials.linkedin.password);
-        await SLEEP(800);
-        await page.click('button[type="submit"]');
-        await page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 25000 }).catch(() => {});
-        await SLEEP(4000);
-      }
-    }
-
-    if (page.url().includes('feed')) {
-      console.log('[LinkedInE2E] ✅ Verified LinkedIn session active.');
-      return true;
-    }
-    return false;
-  } catch (err) {
-    console.warn(`[LinkedInE2E] Login notice: ${err.message}`);
-    return false;
-  }
-}
-
 async function runLinkedInE2E(page, context, maxApplications = 10) {
   console.log('\n======================================================================');
   console.log('💼 [LINKEDIN E2E] STARTING END-TO-END EASY APPLY SUBMISSIONS');
   console.log('======================================================================');
 
-  const loggedIn = await ensureLinkedInLoggedIn(page);
+  const loggedIn = await ensureLinkedInLoggedIn(page, credentials, 'LinkedInE2E');
   if (!loggedIn) {
     console.warn('[LinkedInE2E] Session not logged in or requires checkpoint/2FA. Skipping cycle.');
     return 0;
   }
 
   const existing = getAllApplications();
-  const appliedKeys = new Set(
-    existing.map(a => `${(a.company || '').toLowerCase().trim()}::${(a.title || '').toLowerCase().trim()}`)
-  );
+  const appliedKeys = buildAppliedKeysSet(existing);
 
   let applicationsCount = 0;
 
@@ -80,8 +55,14 @@ async function runLinkedInE2E(page, context, maxApplications = 10) {
     await page.goto(searchUrl, { waitUntil: 'domcontentloaded', timeout: 35000 });
     await SLEEP(4000);
 
+    const authCheck = await isAuthOrBlockedPage(page);
+    if (authCheck.blocked) {
+      console.warn(`[LinkedInE2E] ⚠️ Auth/block encountered (${authCheck.reason}) — stopping cycle.`);
+      break;
+    }
+
     // Wait for jobs container or list to render
-    await page.waitForSelector('ul.scaffold-layout__list-container, .jobs-search-results-list, [data-occludable-job-id], .job-card-container, .jobs-search-results__list-item', { timeout: 8000 }).catch(() => {});
+    await page.waitForSelector('ul.scaffold-layout__list-container, .jobs-search-results-list, [data-occludable-job-id], [data-job-id], .job-card-container, .jobs-search-results__list-item', { timeout: 8000 }).catch(() => {});
 
     // Scroll to populate job card list
     await page.evaluate(() => window.scrollBy(0, 700)).catch(() => {});
@@ -91,21 +72,25 @@ async function runLinkedInE2E(page, context, maxApplications = 10) {
     console.log(`[LinkedInE2E] Found ${jobCards.length} Easy Apply cards for "${role}".`);
 
     const seenInRole = new Set();
-    for (const card of jobCards.slice(0, 8)) {
+    for (const card of jobCards.slice(0, 12)) {
       if (applicationsCount >= maxApplications) break;
 
       try {
         await card.scrollIntoViewIfNeeded().catch(() => {});
-        const titleEl = card.locator('.job-card-list__title, .artdeco-entity-lockup__title, strong, a[data-control-name="job_card_click"]').first();
+        const titleEl = card.locator('.job-card-list__title, .artdeco-entity-lockup__title, strong, a[data-control-name="job_card_click"], a[href*="/jobs/view/"]').first();
         const compEl = card.locator('.job-card-container__primary-description, .artdeco-entity-lockup__subtitle, .job-card-container__company-name').first();
 
-        const title = (await titleEl.innerText().catch(() => 'Senior Leader')).trim();
-        const company = (await compEl.innerText().catch(() => 'LinkedIn Employer')).trim();
+        const title = (await titleEl.innerText().catch(() => '')).split('\n')[0].trim();
+        const company = (await compEl.innerText().catch(() => 'LinkedIn Employer')).split('\n')[0].trim();
 
         if (!title || !company) continue;
+        if (!isRoleRelevant(title)) {
+          console.log(`[LinkedInE2E] ⏭️ Skipping off-domain role: "${title}" @ ${company}`);
+          continue;
+        }
 
         const key = `${company.toLowerCase().trim()}::${title.toLowerCase().trim()}`;
-        if (seenInRole.has(key) || appliedKeys.has(key)) {
+        if (seenInRole.has(key) || hasApplied(appliedKeys, company, title)) {
           if (!seenInRole.has(key)) {
             console.log(`[LinkedInE2E] ⏭️ Already applied to: "${title}" @ ${company}`);
           }
@@ -119,7 +104,7 @@ async function runLinkedInE2E(page, context, maxApplications = 10) {
         await SLEEP(2500);
 
         // Click Easy Apply button
-        const easyApplyBtn = page.locator('button.jobs-apply-button, button:has-text("Easy Apply")').first();
+        const easyApplyBtn = page.locator('button.jobs-apply-button:visible, button:has-text("Easy Apply"):visible').first();
         if (await easyApplyBtn.isVisible({ timeout: 2500 }).catch(() => false)) {
           console.log(`[LinkedInE2E] 🚀 Triggering Easy Apply modal...`);
           await easyApplyBtn.click().catch(() => {});
@@ -127,6 +112,7 @@ async function runLinkedInE2E(page, context, maxApplications = 10) {
 
           // Solve modal wizard
           const submitted = await resolveAndSubmitModal(page, { company, title, maxSteps: 6 });
+          const verified = !(await isAuthOrBlockedPage(page)).blocked && (submitted || await verifySubmissionSuccess(page));
 
           // Dismiss any remaining dialog / feedback
           const dismissBtn = page.locator('button[aria-label="Dismiss"], button:has-text("Done")').first();
@@ -135,17 +121,21 @@ async function runLinkedInE2E(page, context, maxApplications = 10) {
             await SLEEP(1000);
           }
 
-          logApplication({
-            company,
-            title,
-            portal: 'linkedin_easy_apply',
-            url: page.url(),
-            time: new Date().toISOString(),
-            status: 'submitted'
-          });
-          appliedKeys.add(key);
-          applicationsCount++;
-          console.log(`[LinkedInE2E] ✅ SUBMISSION CONFIRMED: "${title}" @ ${company} (${applicationsCount}/${maxApplications})`);
+          if (verified) {
+            logApplication({
+              company,
+              title,
+              portal: 'linkedin_easy_apply',
+              url: page.url(),
+              time: new Date().toISOString(),
+              status: 'submitted'
+            });
+            appliedKeys.add(key);
+            applicationsCount++;
+            console.log(`[LinkedInE2E] ✅ SUBMISSION CONFIRMED: "${title}" @ ${company} (${applicationsCount}/${maxApplications})`);
+          } else {
+            console.log(`[LinkedInE2E] ⚠️ Easy Apply not completed for "${title}" @ ${company}`);
+          }
         }
       } catch (err) {
         console.warn(`[LinkedInE2E] ⚠️ Card skipped: ${err.message.slice(0, 80)}`);

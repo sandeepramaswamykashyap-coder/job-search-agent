@@ -10,6 +10,7 @@
 const fs = require('fs');
 const path = require('path');
 const { generateOutreachTracker } = require('./outreach_tracker');
+const { ensureLinkedInLoggedIn, isAuthOrBlockedPage } = require('./universal_form_resolver');
 
 const CREDENTIALS_FILE = path.join(__dirname, 'credentials.json');
 const CONNECTIONS_FILE = path.join(__dirname, 'connection_requests.json');
@@ -26,41 +27,13 @@ const SEARCH_QUERIES = [
   'transformation director bengaluru'
 ];
 
-async function ensureLinkedInLoggedIn(page) {
-  try {
-    console.log('[LinkedInNetworker] 🌐 Checking LinkedIn authentication status...');
-    await page.goto('https://www.linkedin.com/feed/', { waitUntil: 'domcontentloaded', timeout: 35000 });
-    await SLEEP(3500);
-
-    if (page.url().includes('login') || page.url().includes('checkpoint')) {
-      console.log('[LinkedInNetworker] 🔑 Logging into LinkedIn...');
-      const userInp = page.locator('#username, input[name="session_key"]').first();
-      if (await userInp.isVisible({ timeout: 5000 }).catch(() => false)) {
-        await userInp.fill(credentials.linkedin.username);
-        await SLEEP(800);
-        const passInp = page.locator('#password, input[name="session_password"]').first();
-        await passInp.fill(credentials.linkedin.password);
-        await SLEEP(800);
-        await page.click('button[type="submit"]');
-        await page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 25000 }).catch(() => {});
-        await SLEEP(4000);
-      }
-    }
-
-    return page.url().includes('feed') || page.url().includes('linkedin.com');
-  } catch (err) {
-    console.warn(`[LinkedInNetworker] Auth notice: ${err.message}`);
-    return false;
-  }
-}
-
 async function runLinkedInNetworking(page, context, maxConnections = 5) {
   console.log('\n======================================================================');
   console.log('🤝 [LINKEDIN NETWORKER] STARTING AUTOMATED RECRUITER NETWORKING SWEEP');
   console.log(`Timestamp: ${new Date().toLocaleString()}`);
   console.log('======================================================================');
 
-  const loggedIn = await ensureLinkedInLoggedIn(page);
+  const loggedIn = await ensureLinkedInLoggedIn(page, credentials, 'LinkedInNetworker');
   if (!loggedIn) {
     console.warn('[LinkedInNetworker] ⚠️ Session not active or requires manual checkpoint. Skipping.');
     return 0;
@@ -85,18 +58,23 @@ async function runLinkedInNetworking(page, context, maxConnections = 5) {
       await page.goto(searchUrl, { waitUntil: 'domcontentloaded', timeout: 35000 });
       await SLEEP(4000);
 
+      if ((await isAuthOrBlockedPage(page)).blocked) {
+        console.warn('[LinkedInNetworker] ⚠️ Auth/block encountered on people search — stopping.');
+        break;
+      }
+
       // Scroll to load results
       await page.evaluate(() => window.scrollBy(0, 600)).catch(() => {});
       await SLEEP(2000);
 
-      const resultCards = await page.locator('.reusable-search__result-container, li.reusable-search__result-container').all();
+      const resultCards = await page.locator('.reusable-search__result-container, li.reusable-search__result-container, [data-view-name="search-entity-result-universal-template"], div[data-chameleon-result-urn]').all();
       console.log(`[LinkedInNetworker] Found ${resultCards.length} people profiles for "${query}".`);
 
       for (const card of resultCards.slice(0, 8)) {
         if (connectionsSent >= maxConnections) break;
 
         try {
-          const titleLink = card.locator('.entity-result__title-text a.app-aware-link').first();
+          const titleLink = card.locator('.entity-result__title-text a.app-aware-link, a[href*="/in/"]').first();
           const name = (await titleLink.innerText().catch(() => '')).split('\n')[0].trim();
           const profileUrl = (await titleLink.getAttribute('href').catch(() => '')) || '';
           const headline = (await card.locator('.entity-result__primary-subtitle').first().innerText().catch(() => '')).trim();
