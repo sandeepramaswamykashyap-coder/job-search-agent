@@ -1,9 +1,9 @@
 {
-  "jobsScanned": 10519,
-  "applicationsSubmitted": 811,
-  "totalVerifiedInHistory": 811,
+  "jobsScanned": 10609,
+  "applicationsSubmitted": 812,
+  "totalVerifiedInHistory": 812,
   "portalBreakdown": {
-    "direct_portal_ashby": 357,
+    "direct_portal_ashby": 358,
     "weworkremotely": 37,
     "remoteok": 7,
     "workingnomads": 1,
@@ -15,14 +15,6 @@
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Cognition",
-      "title": "Head of Partnerships - Japan",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/cognition/ce05fcaa-4f22-495f-bfd6-d858a1c37bcf",
-      "time": "2026-11-19T05:07:59.401Z",
-      "status": "UNCONFIRMED"
-    },
     {
       "company": "Baseten",
       "title": "Technical Program Manager, Model Performance",
@@ -4014,10 +4006,18 @@
       "url": "https://weworkremotely.com/remote-jobs/apryse-project-manager-business-transformation",
       "time": "2026-11-30T22:03:32.355Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "Ramp",
+      "title": "Product Operations | Procurement",
+      "portal": "direct_portal_ashby",
+      "url": "https://jobs.ashbyhq.com/ramp/871d2fc8-def8-4837-a9b0-7cc4fe126c2b",
+      "time": "2026-11-30T22:44:44.836Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-30T22:38:22.028Z",
-  "lastUpdated": "1/12/2026, 4:08:22 am",
+  "lastSyncedAt": "2026-11-30T22:44:44.845Z",
+  "lastUpdated": "1/12/2026, 4:14:44 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
