@@ -1,28 +1,20 @@
 {
   "jobsScanned": 5711,
-  "applicationsSubmitted": 720,
-  "totalVerifiedInHistory": 720,
+  "applicationsSubmitted": 721,
+  "totalVerifiedInHistory": 721,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 8,
     "remoteok": 3,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 182,
+    "iimjobs": 183,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 42,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Perplexity",
-      "title": "Member of Technical Staff (Software Engineer, Enterprise Trust & Governance)",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/Perplexity/63785f62-07ac-4dc5-8f68-57779dddb1f3",
-      "time": "2026-11-19T04:55:27.191Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Openai",
       "title": "Account Director, Federal Partnerships (Defense)",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/bureau-veritas-service-delivery-manager-performance-and-continuous-improvement-1740948?ref=sp_br&jobPos=8",
       "time": "2026-11-30T00:10:40.098Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Computacenter - Senior Service Delivery Manager",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/computacenter-senior-service-delivery-manager-1730932?ref=sp&jobPos=9",
+      "time": "2026-11-30T00:48:19.569Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-30T00:10:40.112Z",
-  "lastUpdated": "30/11/2026, 5:40:40 am",
+  "lastSyncedAt": "2026-11-30T00:48:19.581Z",
+  "lastUpdated": "30/11/2026, 6:18:19 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
