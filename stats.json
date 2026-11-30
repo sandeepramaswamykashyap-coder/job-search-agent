@@ -1,7 +1,7 @@
 {
-  "jobsScanned": 5846,
-  "applicationsSubmitted": 769,
-  "totalVerifiedInHistory": 769,
+  "jobsScanned": 5891,
+  "applicationsSubmitted": 781,
+  "totalVerifiedInHistory": 781,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 36,
@@ -11,106 +11,10 @@
     "iimjobs": 187,
     "ashby": 49,
     "unconfirmed": 59,
-    "naukri": 54,
+    "naukri": 66,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Ramp",
-      "title": "Senior Manager, Account Executive | Mid-Market",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/60ed4fac-3833-4495-9b0f-75e6dfe4b36c",
-      "time": "2026-11-19T05:01:18.015Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Partner Director - Japan",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/2877fee4-4657-4986-aa07-15514b66ff41",
-      "time": "2026-11-19T05:01:20.627Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Openai",
-      "title": "GTM Strategy & Operations, Strategic Programs",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/openai/513e213c-2cb1-40d2-950d-3919ff5a68b5",
-      "time": "2026-11-19T05:01:21.425Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Vice President of Sales - KSA",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/d5f631ec-e387-4850-9377-81e8a46f66d5",
-      "time": "2026-11-19T05:01:44.011Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Head of Brand",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/30323399-3039-499d-a0b6-a891ced89e1e",
-      "time": "2026-11-19T05:01:45.522Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Head of Brand",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/30323399-3039-499d-a0b6-a891ced89e1e",
-      "time": "2026-11-19T05:01:45.643Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Manager, Scaled Customer Activation Strategy & Operations",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/afe866c3-3725-4416-9e5f-530ed89b295d",
-      "time": "2026-11-19T05:01:54.538Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Regional Vice President of Sales - ANZ",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/bcb56d79-24fd-46f9-8719-d389a3641f40",
-      "time": "2026-11-19T05:02:07.793Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Director, Product Design",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/78b98c66-af59-4fa8-a5ae-d8af8d737976",
-      "time": "2026-11-19T05:02:16.641Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Director, Product Design",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/78b98c66-af59-4fa8-a5ae-d8af8d737976",
-      "time": "2026-11-19T05:02:16.700Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Account Director - LATAM",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/c7b6cd6d-994e-449d-aabe-32740d9fd968",
-      "time": "2026-11-19T05:02:30.300Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Director, Brand Operations",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/2c101be9-f4b8-4a63-a634-9798d9a09eaa",
-      "time": "2026-11-19T05:02:43.519Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Ramp",
       "title": "Director, Brand Operations",
@@ -4014,10 +3918,106 @@
       "url": "Direct ATS Submission",
       "time": "2026-11-30T05:00:22.623Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "Genpact",
+      "title": "GEN AI Offshore Delivery Leader",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:03:46.479Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Happiest Minds Technologies",
+      "title": "PROGRAM MANAGER - Insurance",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:04:28.032Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Grant Thornton",
+      "title": "Senior Manager (Value Creation)",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:07:49.444Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Love In Store",
+      "title": "Senior Manager - Operations",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:11:45.606Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Capgemini",
+      "title": "Transformation Program Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:13:20.499Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Veeam Software",
+      "title": "Lead Program Manager, Finance Transformation",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:14:00.556Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Ecolab Global Services",
+      "title": "Senior Business Analyst",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:19:27.056Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Nexturn",
+      "title": "Product Manager - ITSM",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:20:11.135Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Carelon Global Solutions",
+      "title": "Data Analytics & Reporting - Asst Manager PMO - BF",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:23:38.147Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "EY",
+      "title": "Senior Manager – Business Acceleration",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:27:44.903Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Metaplore Solutions",
+      "title": "IT Project Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:29:10.717Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Natwest Digitalx",
+      "title": "Benefits and Wellbeing Manager, VP",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:30:03.664Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-30T05:00:22.636Z",
-  "lastUpdated": "30/11/2026, 10:30:22 am",
+  "lastSyncedAt": "2026-11-30T05:30:03.679Z",
+  "lastUpdated": "30/11/2026, 11:00:03 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
