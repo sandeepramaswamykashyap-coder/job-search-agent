@@ -1,7 +1,7 @@
 {
   "jobsScanned": 5891,
-  "applicationsSubmitted": 781,
-  "totalVerifiedInHistory": 781,
+  "applicationsSubmitted": 785,
+  "totalVerifiedInHistory": 785,
   "portalBreakdown": {
     "direct_portal_ashby": 356,
     "weworkremotely": 36,
@@ -11,42 +11,10 @@
     "iimjobs": 187,
     "ashby": 49,
     "unconfirmed": 59,
-    "naukri": 66,
+    "naukri": 70,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Ramp",
-      "title": "Director, Brand Operations",
-      "portal": "ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/2c101be9-f4b8-4a63-a634-9798d9a09eaa",
-      "time": "2026-11-19T05:02:50.086Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Travel Operations Lead",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/ramp/dba53e68-4c96-449d-af4d-27dc475b814c",
-      "time": "2026-11-19T05:03:06.873Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Regional Sales Director",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/5be1f6c8-a40e-4eb0-9fa5-9001cd32ebf6",
-      "time": "2026-11-19T05:03:06.879Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Ramp",
-      "title": "Travel Operations Lead",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/ramp/dba53e68-4c96-449d-af4d-27dc475b814c",
-      "time": "2026-11-19T05:03:14.174Z",
-      "status": "UNCONFIRMED"
-    },
     {
       "company": "Openai",
       "title": "Technical Operations Analyst, User Safety & Risk Operations",
@@ -4014,10 +3982,42 @@
       "url": "Direct ATS Submission",
       "time": "2026-11-30T05:30:03.664Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "EY",
+      "title": "TTT - Servicenow+AI - Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:32:03.258Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Hewlett Packard Enterprise",
+      "title": "Culture & Leadership Excellence Program Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:32:45.124Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Ifinsol Global",
+      "title": "SFCM- Product Owner",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:35:57.583Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Happiest Minds Technologies",
+      "title": "Program Manager",
+      "portal": "naukri",
+      "url": "Direct ATS Submission",
+      "time": "2026-11-30T05:36:37.922Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-11-30T05:30:03.679Z",
-  "lastUpdated": "30/11/2026, 11:00:03 am",
+  "lastSyncedAt": "2026-11-30T05:43:00.867Z",
+  "lastUpdated": "30/11/2026, 11:13:00 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
