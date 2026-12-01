@@ -1,140 +1,20 @@
 {
-  "jobsScanned": 22403,
-  "applicationsSubmitted": 815,
-  "totalVerifiedInHistory": 815,
+  "jobsScanned": 22491,
+  "applicationsSubmitted": 830,
+  "totalVerifiedInHistory": 830,
   "portalBreakdown": {
     "direct_portal_ashby": 358,
     "weworkremotely": 37,
     "remoteok": 8,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 189,
+    "iimjobs": 204,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 94,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Baseten",
-      "title": "Compute Strategy & Operations",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/baseten/768bca5d-287f-405a-b677-605317607178",
-      "time": "2026-11-19T05:08:31.458Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Account Director - LATAM",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/cognition/c7b6cd6d-994e-449d-aabe-32740d9fd968",
-      "time": "2026-11-19T05:08:45.500Z",
-      "status": "UNCONFIRMED"
-    },
-    {
-      "company": "Baseten",
-      "title": "Head of EMEA Sales",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/baseten/55de4d92-fd47-4a92-a3f5-fab2624f6015",
-      "time": "2026-11-19T05:08:59.743Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Head of Partnerships - Japan",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/ce05fcaa-4f22-495f-bfd6-d858a1c37bcf",
-      "time": "2026-11-19T05:09:07.969Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Regional Sales Director",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/cognition/5be1f6c8-a40e-4eb0-9fa5-9001cd32ebf6",
-      "time": "2026-11-19T05:09:19.615Z",
-      "status": "UNCONFIRMED"
-    },
-    {
-      "company": "Baseten",
-      "title": "Recruiting Operations Program Manager",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/baseten/f736f253-7b2d-4a4f-82d6-3f4ebf14c7c6",
-      "time": "2026-11-19T05:09:23.841Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "People Operations Lead",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/cognition/a751b58c-1d1b-48c6-96b4-c668100a9787",
-      "time": "2026-11-19T05:09:38.712Z",
-      "status": "UNCONFIRMED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Head of Safety",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/43f38460-632b-4b0a-8b14-888d117b2e07",
-      "time": "2026-11-19T05:09:39.147Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Baseten",
-      "title": "Technical Program Manager, Forward Deployed Engineering",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/baseten/976f89ef-1065-45a7-8b51-31fecd1ef1e6",
-      "time": "2026-11-19T05:09:49.585Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Head of EMEA Marketing",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/cognition/5e69951b-adac-4e61-9884-eaaea68c059b",
-      "time": "2026-11-19T05:10:02.803Z",
-      "status": "UNCONFIRMED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Head of Global Events",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/cognition/118ac51d-3d39-4587-9054-ab4cd5844765",
-      "time": "2026-11-19T05:10:12.417Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Account Director - Qatar",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/cognition/5308cb82-896c-4f9a-86fd-1d65962ef118",
-      "time": "2026-11-19T05:10:25.873Z",
-      "status": "UNCONFIRMED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Head of Analyst Relations",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/cognition/a3f31e70-e948-44d0-8ce3-f16b2979ff52",
-      "time": "2026-11-19T05:10:40.929Z",
-      "status": "UNCONFIRMED"
-    },
-    {
-      "company": "Anyscale",
-      "title": "Head of Customer Engineering",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/anyscale/469054d6-da2d-4945-8ea1-63ff5bc8007e",
-      "time": "2026-11-19T05:10:49.293Z",
-      "status": "SUBMITTED"
-    },
-    {
-      "company": "Cognition",
-      "title": "Partner Director - US",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/cognition/9b77007b-02f8-4d25-8f46-fab3a06ea1c0",
-      "time": "2026-11-19T05:10:57.980Z",
-      "status": "UNCONFIRMED"
-    },
     {
       "company": "Cognition",
       "title": "Head of Safety",
@@ -4014,10 +3894,130 @@
       "url": "https://www.iimjobs.com/j/relevant-daimler-truck-senior-consultant-enterprise-transformation-and-business-excellence-1748978?ref=sp_br&jobPos=2",
       "time": "2026-12-01T06:26:18.311Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Sava Healthcare - Head - IT & Digital Transformation",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/sava-healthcare-head-it-and-digital-transformation-1749227?ref=sp_prm&jobPos=1",
+      "time": "2026-12-01T16:48:25.260Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Consultant - Workforce Transformation",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/consultant-workforce-transformation-1748812?ref=sp&jobPos=11",
+      "time": "2026-12-01T16:48:38.945Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "AI Transformation Leader",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/ai-transformation-leader-1748759?ref=sp&jobPos=12",
+      "time": "2026-12-01T16:48:48.327Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Strategy & Transformation Lead - Consulting",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/strategy-and-transformation-lead-consulting-1748824?ref=sp&jobPos=15",
+      "time": "2026-12-01T16:48:57.619Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Consultant - Business Transformation & Process Excellence",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/consultant-business-transformation-and-process-excellence-1749088?ref=sp&jobPos=11",
+      "time": "2026-12-01T16:49:19.256Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Unicorn Tech Media - Senior Manager - Media Operations",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/unicorn-tech-media-senior-manager-media-operations-1749236?ref=sp_br&jobPos=7",
+      "time": "2026-12-01T16:49:32.590Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Olyv - Program Manager - Founder's Office",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/olyv-program-manager-founder039s-office-1748810?ref=sp_br_prm&jobPos=2",
+      "time": "2026-12-01T16:49:49.838Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Spinny - Program Manager - Supply Quality",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/spinny-program-manager-supply-quality-1749217?ref=sp_br&jobPos=8",
+      "time": "2026-12-01T16:49:58.969Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "InCred - Portfolio Risk Manager",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/incred-portfolio-risk-manager-1748839?ref=sp_br_prm&jobPos=1",
+      "time": "2026-12-01T16:50:16.429Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Senior Manager/Chief Manager - Data Science - Insurance - IIT/NIT/IIM/FMS/MDI",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/senior-manager-chief-manager-data-science-insurance-iit-nit-iim-fms-mdi-1748821?ref=sp&jobPos=12",
+      "time": "2026-12-01T16:50:29.898Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Trantor - Senior Service Delivery Manager",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/trantor-senior-service-delivery-manager-1749160?ref=sp&jobPos=1",
+      "time": "2026-12-01T16:51:11.797Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Senior Manager - Treasury - Banking & Finance",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/senior-manager-treasury-banking-and-finance-1748956?ref=sp_prm&jobPos=3",
+      "time": "2026-12-01T16:51:25.204Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Prozo - Senior Manager - Quality Assurance",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/prozo-senior-manager-quality-assurance-1747270?ref=sp_prm&jobPos=13",
+      "time": "2026-12-01T16:51:34.513Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "True Credits - Senior Manager - Compliance",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/true-credits-senior-manager-compliance-1746752?ref=sp_br_prm&jobPos=14",
+      "time": "2026-12-01T16:51:43.786Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Senior Manager - Investment Advisory",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/senior-manager-investment-advisory-1748188?ref=sp_br&jobPos=17",
+      "time": "2026-12-01T16:51:53.170Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-12-01T16:43:41.048Z",
-  "lastUpdated": "1/12/2026, 10:13:41 pm",
+  "lastSyncedAt": "2026-12-01T16:51:53.186Z",
+  "lastUpdated": "1/12/2026, 10:21:53 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
