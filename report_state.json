@@ -1,12 +1,7 @@
 {
   "lastMorningReportDate": "Mon Oct 05 2026",
-  "lastEveningReportDate": "Mon Nov 30 2026",
+  "lastEveningReportDate": "Tue Dec 01 2026",
   "history": [
-    {
-      "type": "evening",
-      "date": "Wed Nov 11 2026",
-      "timestamp": "2026-11-11T14:30:21.628Z"
-    },
     {
       "type": "evening",
       "date": "Wed Nov 11 2026",
@@ -151,6 +146,11 @@
       "type": "evening",
       "date": "Mon Nov 30 2026",
       "timestamp": "2026-11-30T16:03:23.721Z"
+    },
+    {
+      "type": "evening",
+      "date": "Tue Dec 01 2026",
+      "timestamp": "2026-12-01T14:30:55.273Z"
     }
   ]
 }
