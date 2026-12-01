@@ -1,9 +1,9 @@
 {
-  "jobsScanned": 23015,
-  "applicationsSubmitted": 830,
-  "totalVerifiedInHistory": 830,
+  "jobsScanned": 23059,
+  "applicationsSubmitted": 831,
+  "totalVerifiedInHistory": 831,
   "portalBreakdown": {
-    "direct_portal_ashby": 358,
+    "direct_portal_ashby": 359,
     "weworkremotely": 37,
     "remoteok": 8,
     "workingnomads": 1,
@@ -15,14 +15,6 @@
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Cognition",
-      "title": "Head of Safety",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/cognition/43f38460-632b-4b0a-8b14-888d117b2e07",
-      "time": "2026-11-19T05:11:17.033Z",
-      "status": "UNCONFIRMED"
-    },
     {
       "company": "Deepgram",
       "title": "Director, GTM Engineering",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/senior-manager-investment-advisory-1748188?ref=sp_br&jobPos=17",
       "time": "2026-12-01T16:51:53.170Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "Deepgram",
+      "title": "SDET, Agentic AI (Desktop Apps)",
+      "portal": "direct_portal_ashby",
+      "url": "https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc",
+      "time": "2026-12-01T17:42:28.018Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-12-01T17:40:44.260Z",
-  "lastUpdated": "1/12/2026, 11:10:44 pm",
+  "lastSyncedAt": "2026-12-01T17:42:28.034Z",
+  "lastUpdated": "1/12/2026, 11:12:28 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
