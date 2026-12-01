@@ -1,11 +1,11 @@
 {
-  "jobsScanned": 12139,
-  "applicationsSubmitted": 10,
-  "totalVerifiedInHistory": 812,
+  "jobsScanned": 12231,
+  "applicationsSubmitted": 813,
+  "totalVerifiedInHistory": 813,
   "portalBreakdown": {
     "direct_portal_ashby": 358,
     "weworkremotely": 37,
-    "remoteok": 7,
+    "remoteok": 8,
     "workingnomads": 1,
     "direct_portal_workday": 2,
     "iimjobs": 187,
@@ -15,14 +15,6 @@
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Baseten",
-      "title": "Technical Program Manager, Model Performance",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/baseten/40bce839-10ad-4274-a988-7cee8e0f795e",
-      "time": "2026-11-19T05:08:06.522Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Cognition",
       "title": "Partner Director - Japan",
@@ -4016,64 +4008,16 @@
       "status": "SUBMITTED"
     },
     {
-      "company": "Smart Suites",
-      "title": "Vehicle Sourcing &amp; Import Operations Manager",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/smart-suites-vehicle-sourcing-import-operations-manager",
-      "time": "2026-12-01T01:00:25.550Z"
-    },
-    {
-      "company": "Grüns",
-      "title": "People Operations Manager",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/gruns-people-operations-manager",
-      "time": "2026-12-01T01:00:25.553Z"
-    },
-    {
-      "company": "Lighthouse",
-      "title": "Review Program Manager",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/lighthouse-review-program-manager",
-      "time": "2026-12-01T01:00:25.555Z"
-    },
-    {
-      "company": "Super Speciosa",
-      "title": "Supply Chain &amp; Operations Manager - LATAM",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/super-speciosa-supply-chain-operations-manager-latam",
-      "time": "2026-12-01T01:00:25.557Z"
-    },
-    {
-      "company": "Toptal",
-      "title": "Agile Program Manager",
+      "company": "M3USA",
+      "title": "Senior Project Manager, Market Research (Remote)",
       "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-agile-program-manager-toptal-1137692",
-      "time": "2026-12-01T01:00:25.559Z"
-    },
-    {
-      "company": "Mecka",
-      "title": "Partner Operations Manager",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-partner-operations-manager-mecka-1137609",
-      "time": "2026-12-01T01:00:25.561Z"
-    },
-    {
-      "company": "Smile Digital Health",
-      "title": "Cloud Engineer Automation",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-cloud-engineer-automation-smile-digital-health-1137600",
-      "time": "2026-12-01T01:00:25.564Z"
-    },
-    {
-      "company": "Proxify",
-      "title": "Senior QA Automation Engineer",
-      "portal": "workingnomads",
-      "url": "https://www.workingnomads.com/job/go/2007928/",
-      "time": "2026-12-01T01:00:25.566Z"
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-market-research-remote-m3usa-1138351",
+      "time": "2026-12-01T01:05:40.331Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-12-01T00:56:13.170Z",
-  "lastUpdated": "1/12/2026, 6:26:13 am",
+  "lastSyncedAt": "2026-12-01T01:09:20.263Z",
+  "lastUpdated": "1/12/2026, 6:39:20 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
@@ -4466,6 +4410,14 @@
       "region": "Worldwide",
       "portal": "weworkremotely",
       "scannedAt": "2026-11-30T22:03:32.355Z"
+    },
+    {
+      "title": "Senior Project Manager, Market Research (Remote)",
+      "company": "M3USA",
+      "link": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-market-research-remote-m3usa-1138351",
+      "region": "US Only",
+      "portal": "remoteok",
+      "scannedAt": "2026-12-01T01:05:40.331Z"
     }
   ]
 }
