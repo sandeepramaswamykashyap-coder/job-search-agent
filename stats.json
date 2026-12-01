@@ -1,28 +1,20 @@
 {
-  "jobsScanned": 14439,
-  "applicationsSubmitted": 813,
-  "totalVerifiedInHistory": 813,
+  "jobsScanned": 14669,
+  "applicationsSubmitted": 814,
+  "totalVerifiedInHistory": 814,
   "portalBreakdown": {
     "direct_portal_ashby": 358,
     "weworkremotely": 37,
     "remoteok": 8,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 187,
+    "iimjobs": 188,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 94,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Cognition",
-      "title": "Partner Director - Japan",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/cognition/2877fee4-4657-4986-aa07-15514b66ff41",
-      "time": "2026-11-19T05:08:23.444Z",
-      "status": "UNCONFIRMED"
-    },
     {
       "company": "Sentry",
       "title": "Director of Engineering, Platform (Runtime & Stateful Systems)",
@@ -4014,10 +4006,18 @@
       "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-market-research-remote-m3usa-1138351",
       "time": "2026-12-01T01:05:40.331Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "BatterySmart - Senior Program Manager",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/batterysmart-senior-program-manager-1748906?ref=sp&jobPos=14",
+      "time": "2026-12-01T04:40:25.328Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-12-01T04:23:58.181Z",
-  "lastUpdated": "1/12/2026, 9:53:58 am",
+  "lastSyncedAt": "2026-12-01T04:43:04.787Z",
+  "lastUpdated": "1/12/2026, 10:13:04 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
