@@ -1,10 +1,10 @@
 {
-  "jobsScanned": 24616,
-  "applicationsSubmitted": 10,
-  "totalVerifiedInHistory": 832,
+  "jobsScanned": 24661,
+  "applicationsSubmitted": 833,
+  "totalVerifiedInHistory": 833,
   "portalBreakdown": {
     "direct_portal_ashby": 359,
-    "weworkremotely": 37,
+    "weworkremotely": 38,
     "remoteok": 8,
     "workingnomads": 1,
     "direct_portal_workday": 2,
@@ -15,14 +15,6 @@
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Cognition",
-      "title": "Head of Global Events",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/cognition/118ac51d-3d39-4587-9054-ab4cd5844765",
-      "time": "2026-11-19T05:11:38.142Z",
-      "status": "UNCONFIRMED"
-    },
     {
       "company": "Deepgram",
       "title": "Senior Manager, Events & Field Marketing",
@@ -4016,71 +4008,16 @@
       "status": "SUBMITTED"
     },
     {
-      "company": "Smart Suites",
-      "title": "Vehicle Sourcing &amp; Import Operations Manager",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/smart-suites-vehicle-sourcing-import-operations-manager",
-      "time": "2026-12-01T19:59:15.267Z"
-    },
-    {
-      "company": "Grüns",
-      "title": "People Operations Manager",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/gruns-people-operations-manager",
-      "time": "2026-12-01T19:59:15.269Z"
-    },
-    {
-      "company": "Lighthouse",
-      "title": "Review Program Manager",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/lighthouse-review-program-manager",
-      "time": "2026-12-01T19:59:15.270Z"
-    },
-    {
-      "company": "Super Speciosa",
-      "title": "Supply Chain &amp; Operations Manager - LATAM",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/super-speciosa-supply-chain-operations-manager-latam",
-      "time": "2026-12-01T19:59:15.271Z"
-    },
-    {
-      "company": "Toptal",
-      "title": "Agile Program Manager",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-agile-program-manager-toptal-1137692",
-      "time": "2026-12-01T19:59:15.272Z"
-    },
-    {
-      "company": "Mecka",
-      "title": "Partner Operations Manager",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-partner-operations-manager-mecka-1137609",
-      "time": "2026-12-01T19:59:15.273Z"
-    },
-    {
-      "company": "Smile Digital Health",
-      "title": "Cloud Engineer Automation",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-cloud-engineer-automation-smile-digital-health-1137600",
-      "time": "2026-12-01T19:59:15.274Z"
-    },
-    {
-      "company": "Proxify",
-      "title": "Senior QA Automation Engineer",
-      "portal": "workingnomads",
-      "url": "https://www.workingnomads.com/job/go/2007928/",
-      "time": "2026-12-01T19:59:15.275Z"
-    },
-    {
       "company": "Ergomed",
       "title": "Project Manager (Oncology/Neurology)",
       "portal": "weworkremotely",
       "url": "https://weworkremotely.com/remote-jobs/ergomed-project-manager-oncology-neurology",
-      "time": "2026-12-01T20:04:25.407Z"
+      "time": "2026-12-01T20:04:25.407Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-12-01T19:58:54.451Z",
-  "lastUpdated": "2/12/2026, 1:28:54 am",
+  "lastSyncedAt": "2026-12-01T20:13:17.368Z",
+  "lastUpdated": "2/12/2026, 1:43:17 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
