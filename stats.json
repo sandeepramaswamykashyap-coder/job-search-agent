@@ -1,28 +1,20 @@
 {
-  "jobsScanned": 33518,
-  "applicationsSubmitted": 837,
-  "totalVerifiedInHistory": 837,
+  "jobsScanned": 33561,
+  "applicationsSubmitted": 838,
+  "totalVerifiedInHistory": 838,
   "portalBreakdown": {
     "direct_portal_ashby": 359,
     "weworkremotely": 38,
     "remoteok": 8,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 209,
+    "iimjobs": 210,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 94,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Deepgram",
-      "title": "Senior Manager, Events & Field Marketing",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/Deepgram/1aa2d74f-ca29-4652-8fb2-4c23dad6380b",
-      "time": "2026-11-19T05:12:39.372Z",
-      "status": "UNCONFIRMED"
-    },
     {
       "company": "Character",
       "title": "Technical Program Manager, Product Experience",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/amgen-senior-manager-operations-finance-1749387?ref=sp_prm&jobPos=1",
       "time": "2026-12-02T08:54:21.936Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Program Manager - Identity & Access Management - IT Services",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/program-manager-identity-and-access-management-it-services-1749411?ref=sp&jobPos=18",
+      "time": "2026-12-02T09:49:47.178Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-12-02T09:46:07.321Z",
-  "lastUpdated": "2/12/2026, 3:16:07 pm",
+  "lastSyncedAt": "2026-12-02T09:51:42.706Z",
+  "lastUpdated": "2/12/2026, 3:21:42 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
