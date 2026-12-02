@@ -1,28 +1,20 @@
 {
-  "jobsScanned": 32916,
-  "applicationsSubmitted": 836,
-  "totalVerifiedInHistory": 836,
+  "jobsScanned": 32959,
+  "applicationsSubmitted": 837,
+  "totalVerifiedInHistory": 837,
   "portalBreakdown": {
     "direct_portal_ashby": 359,
     "weworkremotely": 38,
     "remoteok": 8,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 208,
+    "iimjobs": 209,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 94,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Deepgram",
-      "title": "Senior Manager, Deal Desk",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/Deepgram/77d4c84e-e1e6-444b-8cbd-0d34a7235639",
-      "time": "2026-11-19T05:12:30.971Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Deepgram",
       "title": "Senior Manager, Events & Field Marketing",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/senior-director-technology-and-digital-transformation-it-1749353?ref=sp&jobPos=12",
       "time": "2026-12-02T07:22:50.345Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Amgen - Senior Manager - Operations Finance",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/amgen-senior-manager-operations-finance-1749387?ref=sp_prm&jobPos=1",
+      "time": "2026-12-02T08:54:21.936Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-12-02T08:49:15.740Z",
-  "lastUpdated": "2/12/2026, 2:19:15 pm",
+  "lastSyncedAt": "2026-12-02T08:55:52.164Z",
+  "lastUpdated": "2/12/2026, 2:25:52 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
