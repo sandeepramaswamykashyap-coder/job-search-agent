@@ -1,6 +1,6 @@
 {
-  "jobsScanned": 28936,
-  "applicationsSubmitted": 10,
+  "jobsScanned": 29071,
+  "applicationsSubmitted": 833,
   "totalVerifiedInHistory": 833,
   "portalBreakdown": {
     "direct_portal_ashby": 359,
@@ -4014,66 +4014,10 @@
       "url": "https://weworkremotely.com/remote-jobs/ergomed-project-manager-oncology-neurology",
       "time": "2026-12-01T20:04:25.407Z",
       "status": "SUBMITTED"
-    },
-    {
-      "company": "Smart Suites",
-      "title": "Vehicle Sourcing &amp; Import Operations Manager",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/smart-suites-vehicle-sourcing-import-operations-manager",
-      "time": "2026-12-02T02:35:07.313Z"
-    },
-    {
-      "company": "Grüns",
-      "title": "People Operations Manager",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/gruns-people-operations-manager",
-      "time": "2026-12-02T02:35:07.316Z"
-    },
-    {
-      "company": "Lighthouse",
-      "title": "Review Program Manager",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/lighthouse-review-program-manager",
-      "time": "2026-12-02T02:35:07.319Z"
-    },
-    {
-      "company": "Super Speciosa",
-      "title": "Supply Chain &amp; Operations Manager - LATAM",
-      "portal": "weworkremotely",
-      "url": "https://weworkremotely.com/remote-jobs/super-speciosa-supply-chain-operations-manager-latam",
-      "time": "2026-12-02T02:35:07.321Z"
-    },
-    {
-      "company": "Mecka",
-      "title": "Partner Operations Manager",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-partner-operations-manager-mecka-1137609",
-      "time": "2026-12-02T02:35:07.323Z"
-    },
-    {
-      "company": "Smile Digital Health",
-      "title": "Cloud Engineer Automation",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-cloud-engineer-automation-smile-digital-health-1137600",
-      "time": "2026-12-02T02:35:07.325Z"
-    },
-    {
-      "company": "Toptal",
-      "title": "Agile Program Manager",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-agile-program-manager-toptal-1137692",
-      "time": "2026-12-02T02:35:07.326Z"
-    },
-    {
-      "company": "Proxify",
-      "title": "Senior QA Automation Engineer",
-      "portal": "workingnomads",
-      "url": "https://www.workingnomads.com/job/go/2007928/",
-      "time": "2026-12-02T02:35:07.330Z"
     }
   ],
-  "lastSyncedAt": "2026-12-02T02:31:09.805Z",
-  "lastUpdated": "2/12/2026, 8:01:09 am",
+  "lastSyncedAt": "2026-12-02T02:49:22.854Z",
+  "lastUpdated": "2/12/2026, 8:19:22 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
