@@ -1,6 +1,6 @@
 {
-  "jobsScanned": 36163,
-  "applicationsSubmitted": 838,
+  "jobsScanned": 36165,
+  "applicationsSubmitted": 8,
   "totalVerifiedInHistory": 838,
   "portalBreakdown": {
     "direct_portal_ashby": 359,
@@ -4014,10 +4014,17 @@
       "url": "https://www.iimjobs.com/j/program-manager-identity-and-access-management-it-services-1749411?ref=sp&jobPos=18",
       "time": "2026-12-02T09:49:47.178Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "Proxify",
+      "title": "Senior QA Automation Engineer",
+      "portal": "workingnomads",
+      "url": "https://www.workingnomads.com/job/go/2007928/",
+      "time": "2026-12-02T14:34:01.830Z"
     }
   ],
-  "lastSyncedAt": "2026-12-02T14:30:04.709Z",
-  "lastUpdated": "2/12/2026, 8:00:04 pm",
+  "lastSyncedAt": "2026-12-02T14:32:20.542Z",
+  "lastUpdated": "2/12/2026, 8:02:20 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
