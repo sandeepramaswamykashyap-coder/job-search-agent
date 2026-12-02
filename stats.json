@@ -1,28 +1,20 @@
 {
-  "jobsScanned": 31927,
-  "applicationsSubmitted": 835,
-  "totalVerifiedInHistory": 835,
+  "jobsScanned": 31970,
+  "applicationsSubmitted": 836,
+  "totalVerifiedInHistory": 836,
   "portalBreakdown": {
     "direct_portal_ashby": 359,
     "weworkremotely": 38,
     "remoteok": 8,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 207,
+    "iimjobs": 208,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 94,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Deepgram",
-      "title": "Director, GTM Engineering",
-      "portal": "unconfirmed",
-      "url": "https://jobs.ashbyhq.com/Deepgram/e8b2cd20-bd98-4977-b9a9-cfa6868cc122",
-      "time": "2026-11-19T05:12:17.303Z",
-      "status": "UNCONFIRMED"
-    },
     {
       "company": "Deepgram",
       "title": "Senior Manager, Deal Desk",
@@ -4014,10 +4006,18 @@
       "url": "https://www.iimjobs.com/j/lenskart-program-manager-business-operations-and-retail-strategy-1749332?ref=sp_br&jobPos=18",
       "time": "2026-12-02T07:04:32.936Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Senior Director - Technology & Digital Transformation - IT",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/senior-director-technology-and-digital-transformation-it-1749353?ref=sp&jobPos=12",
+      "time": "2026-12-02T07:22:50.345Z",
+      "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-12-02T07:17:55.457Z",
-  "lastUpdated": "2/12/2026, 12:47:55 pm",
+  "lastSyncedAt": "2026-12-02T07:23:25.010Z",
+  "lastUpdated": "2/12/2026, 12:53:25 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
