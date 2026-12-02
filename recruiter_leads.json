@@ -1798,26 +1798,5 @@
     "persona": "hiring_manager",
     "portal": "direct_directory",
     "extractedAt": "2026-10-08T12:02:21.050Z"
-  },
-  {
-    "email": "trshankar@artizent.com",
-    "company": "Artizent",
-    "title": "Program Manager/Program Director",
-    "portal": "naukri",
-    "extractedAt": "2026-11-30T04:50:05.150Z"
-  },
-  {
-    "email": "anushka.menon@persolapac.com",
-    "company": "Mega Business Consulting",
-    "title": "Program Manager",
-    "portal": "naukri",
-    "extractedAt": "2026-11-30T04:52:46.584Z"
-  },
-  {
-    "email": "neha.kumari@navikenz.com",
-    "company": "Navikenz India",
-    "title": "Product Manager Commercial",
-    "portal": "naukri",
-    "extractedAt": "2026-11-30T05:01:37.648Z"
   }
 ]
