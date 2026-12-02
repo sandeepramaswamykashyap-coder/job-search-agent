@@ -1,5 +1,5 @@
 {
-  "jobsScanned": 27406,
+  "jobsScanned": 27451,
   "applicationsSubmitted": 833,
   "totalVerifiedInHistory": 833,
   "portalBreakdown": {
@@ -4016,8 +4016,8 @@
       "status": "SUBMITTED"
     }
   ],
-  "lastSyncedAt": "2026-12-02T00:17:48.223Z",
-  "lastUpdated": "2/12/2026, 5:47:48 am",
+  "lastSyncedAt": "2026-12-02T00:23:59.422Z",
+  "lastUpdated": "2/12/2026, 5:53:59 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
