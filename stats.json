@@ -1,28 +1,20 @@
 {
-  "jobsScanned": 30552,
-  "applicationsSubmitted": 833,
-  "totalVerifiedInHistory": 833,
+  "jobsScanned": 30684,
+  "applicationsSubmitted": 11,
+  "totalVerifiedInHistory": 834,
   "portalBreakdown": {
     "direct_portal_ashby": 359,
     "weworkremotely": 38,
     "remoteok": 8,
     "workingnomads": 1,
     "direct_portal_workday": 2,
-    "iimjobs": 205,
+    "iimjobs": 206,
     "ashby": 49,
     "unconfirmed": 59,
     "naukri": 94,
     "indeed": 18
   },
   "appliedRolesList": [
-    {
-      "company": "Deepgram",
-      "title": "Senior Manager, Events & Field Marketing",
-      "portal": "direct_portal_ashby",
-      "url": "https://jobs.ashbyhq.com/Deepgram/1aa2d74f-ca29-4652-8fb2-4c23dad6380b",
-      "time": "2026-11-19T05:11:54.888Z",
-      "status": "SUBMITTED"
-    },
     {
       "company": "Anyscale",
       "title": "Head of Customer Engineering",
@@ -4014,10 +4006,74 @@
       "url": "https://weworkremotely.com/remote-jobs/ergomed-project-manager-oncology-neurology",
       "time": "2026-12-01T20:04:25.407Z",
       "status": "SUBMITTED"
+    },
+    {
+      "company": "IIMJobs Verified Employer",
+      "title": "Vodafone India Services - Business Transformation & HR Portfolio Lead",
+      "portal": "iimjobs",
+      "url": "https://www.iimjobs.com/j/vodafone-india-services-business-transformation-and-hr-portfolio-lead-1749276?ref=sp_br_prm&jobPos=1",
+      "time": "2026-12-02T05:13:49.856Z",
+      "status": "SUBMITTED"
+    },
+    {
+      "company": "Smart Suites",
+      "title": "Vehicle Sourcing &amp; Import Operations Manager",
+      "portal": "weworkremotely",
+      "url": "https://weworkremotely.com/remote-jobs/smart-suites-vehicle-sourcing-import-operations-manager",
+      "time": "2026-12-02T05:14:36.375Z"
+    },
+    {
+      "company": "Grüns",
+      "title": "People Operations Manager",
+      "portal": "weworkremotely",
+      "url": "https://weworkremotely.com/remote-jobs/gruns-people-operations-manager",
+      "time": "2026-12-02T05:14:36.377Z"
+    },
+    {
+      "company": "Lighthouse",
+      "title": "Review Program Manager",
+      "portal": "weworkremotely",
+      "url": "https://weworkremotely.com/remote-jobs/lighthouse-review-program-manager",
+      "time": "2026-12-02T05:14:36.378Z"
+    },
+    {
+      "company": "Super Speciosa",
+      "title": "Supply Chain &amp; Operations Manager - LATAM",
+      "portal": "weworkremotely",
+      "url": "https://weworkremotely.com/remote-jobs/super-speciosa-supply-chain-operations-manager-latam",
+      "time": "2026-12-02T05:14:36.380Z"
+    },
+    {
+      "company": "Mecka",
+      "title": "Partner Operations Manager",
+      "portal": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-partner-operations-manager-mecka-1137609",
+      "time": "2026-12-02T05:14:36.381Z"
+    },
+    {
+      "company": "Smile Digital Health",
+      "title": "Cloud Engineer Automation",
+      "portal": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-cloud-engineer-automation-smile-digital-health-1137600",
+      "time": "2026-12-02T05:14:36.382Z"
+    },
+    {
+      "company": "Toptal",
+      "title": "Agile Program Manager",
+      "portal": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-agile-program-manager-toptal-1137692",
+      "time": "2026-12-02T05:14:36.383Z"
+    },
+    {
+      "company": "Proxify",
+      "title": "Senior QA Automation Engineer",
+      "portal": "workingnomads",
+      "url": "https://www.workingnomads.com/job/go/2007928/",
+      "time": "2026-12-02T05:14:36.384Z"
     }
   ],
-  "lastSyncedAt": "2026-12-02T05:02:59.275Z",
-  "lastUpdated": "2/12/2026, 10:32:59 am",
+  "lastSyncedAt": "2026-12-02T05:13:49.874Z",
+  "lastUpdated": "2/12/2026, 10:43:49 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
