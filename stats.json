@@ -1,6 +1,6 @@
 {
-  "jobsScanned": 31222,
-  "applicationsSubmitted": 6,
+  "jobsScanned": 31354,
+  "applicationsSubmitted": 834,
   "totalVerifiedInHistory": 834,
   "portalBreakdown": {
     "direct_portal_ashby": 359,
@@ -4014,31 +4014,10 @@
       "url": "https://www.iimjobs.com/j/vodafone-india-services-business-transformation-and-hr-portfolio-lead-1749276?ref=sp_br_prm&jobPos=1",
       "time": "2026-12-02T05:13:49.856Z",
       "status": "SUBMITTED"
-    },
-    {
-      "company": "Mecka",
-      "title": "Partner Operations Manager",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-partner-operations-manager-mecka-1137609",
-      "time": "2026-12-02T06:08:27.045Z"
-    },
-    {
-      "company": "Smile Digital Health",
-      "title": "Cloud Engineer Automation",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-cloud-engineer-automation-smile-digital-health-1137600",
-      "time": "2026-12-02T06:08:27.048Z"
-    },
-    {
-      "company": "Proxify",
-      "title": "Senior QA Automation Engineer",
-      "portal": "workingnomads",
-      "url": "https://www.workingnomads.com/job/go/2007928/",
-      "time": "2026-12-02T06:08:27.049Z"
     }
   ],
-  "lastSyncedAt": "2026-12-02T06:05:46.430Z",
-  "lastUpdated": "2/12/2026, 11:35:46 am",
+  "lastSyncedAt": "2026-12-02T06:18:47.366Z",
+  "lastUpdated": "2/12/2026, 11:48:47 am",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
