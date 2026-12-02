@@ -1,6 +1,6 @@
 {
-  "jobsScanned": 31413,
-  "applicationsSubmitted": 7,
+  "jobsScanned": 31501,
+  "applicationsSubmitted": 834,
   "totalVerifiedInHistory": 834,
   "portalBreakdown": {
     "direct_portal_ashby": 359,
@@ -4014,38 +4014,10 @@
       "url": "https://www.iimjobs.com/j/vodafone-india-services-business-transformation-and-hr-portfolio-lead-1749276?ref=sp_br_prm&jobPos=1",
       "time": "2026-12-02T05:13:49.856Z",
       "status": "SUBMITTED"
-    },
-    {
-      "company": "Toptal",
-      "title": "Agile Program Manager",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-agile-program-manager-toptal-1137692",
-      "time": "2026-12-02T06:29:14.274Z"
-    },
-    {
-      "company": "Mecka",
-      "title": "Partner Operations Manager",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-partner-operations-manager-mecka-1137609",
-      "time": "2026-12-02T06:29:14.277Z"
-    },
-    {
-      "company": "Smile Digital Health",
-      "title": "Cloud Engineer Automation",
-      "portal": "remoteok",
-      "url": "https://remoteOK.com/remote-jobs/remote-cloud-engineer-automation-smile-digital-health-1137600",
-      "time": "2026-12-02T06:29:14.279Z"
-    },
-    {
-      "company": "Proxify",
-      "title": "Senior QA Automation Engineer",
-      "portal": "workingnomads",
-      "url": "https://www.workingnomads.com/job/go/2007928/",
-      "time": "2026-12-02T06:29:14.281Z"
     }
   ],
-  "lastSyncedAt": "2026-12-02T06:25:24.235Z",
-  "lastUpdated": "2/12/2026, 11:55:24 am",
+  "lastSyncedAt": "2026-12-02T06:39:05.081Z",
+  "lastUpdated": "2/12/2026, 12:09:05 pm",
   "remoteJobs": [
     {
       "title": "Service Delivery and Operations Manager - Dayshift Remote",
