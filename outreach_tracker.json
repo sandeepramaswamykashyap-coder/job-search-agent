@@ -7,7 +7,7 @@
     "underEvaluation_3_4_days": 0,
     "followUpEligible_5plus_days": 223
   },
-  "lastUpdated": "2026-12-02T04:05:23.764Z",
+  "lastUpdated": "2026-12-02T04:07:18.380Z",
   "emailsList": [
     {
       "type": "Cold Email",
@@ -1995,7 +1995,7 @@
       "company": "Splunk India",
       "title": "Vice President - Engineering Operations & Delivery",
       "dispatchedAt": "2026-11-19T04:05:36.738Z",
-      "daysElapsed": 12,
+      "daysElapsed": 13,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -2006,7 +2006,7 @@
       "company": "Oracle India",
       "title": "Vice President - Global Business Unit Delivery",
       "dispatchedAt": "2026-11-19T04:06:16.316Z",
-      "daysElapsed": 12,
+      "daysElapsed": 13,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -2017,7 +2017,7 @@
       "company": "Oracle India",
       "title": "Senior Director - Talent Acquisition",
       "dispatchedAt": "2026-11-19T04:06:44.504Z",
-      "daysElapsed": 12,
+      "daysElapsed": 13,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -2028,7 +2028,7 @@
       "company": "Akamai Technologies India",
       "title": "Director - Global Service Delivery & Operations",
       "dispatchedAt": "2026-11-19T04:07:13.196Z",
-      "daysElapsed": 12,
+      "daysElapsed": 13,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
