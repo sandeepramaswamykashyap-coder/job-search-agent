@@ -7,7 +7,7 @@
     "underEvaluation_3_4_days": 0,
     "followUpEligible_5plus_days": 223
   },
-  "lastUpdated": "2026-12-03T03:34:11.113Z",
+  "lastUpdated": "2026-12-03T03:55:30.137Z",
   "emailsList": [
     {
       "type": "Cold Email",
@@ -1236,7 +1236,7 @@
       "company": "Wipro Limited",
       "title": "Chief Executive Officer & Managing Director",
       "dispatchedAt": "2026-11-19T03:44:24.480Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1247,7 +1247,7 @@
       "company": "Cognizant",
       "title": "Chief Financial Officer & Transformation Leader",
       "dispatchedAt": "2026-11-19T03:44:35.776Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1258,7 +1258,7 @@
       "company": "HCLTech",
       "title": "Chief People Officer & Head of Talent Acquisition",
       "dispatchedAt": "2026-11-19T03:44:46.830Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1269,7 +1269,7 @@
       "company": "Tech Mahindra",
       "title": "Chief People Officer & Head of TA",
       "dispatchedAt": "2026-11-19T03:44:57.890Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1280,7 +1280,7 @@
       "company": "Genpact",
       "title": "President & Chief Executive Officer",
       "dispatchedAt": "2026-11-19T03:45:10.219Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1291,7 +1291,7 @@
       "company": "EXL Service",
       "title": "Vice Chairman & Chief Executive Officer",
       "dispatchedAt": "2026-11-19T03:45:20.082Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1302,7 +1302,7 @@
       "company": "WNS Global Services",
       "title": "Group Chief Executive Officer",
       "dispatchedAt": "2026-11-19T03:45:31.159Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1313,7 +1313,7 @@
       "company": "WNS Global Services",
       "title": "Chief People Officer & Head TA",
       "dispatchedAt": "2026-11-19T03:45:42.653Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1324,7 +1324,7 @@
       "company": "Mphasis",
       "title": "Chief Executive Officer & Managing Director",
       "dispatchedAt": "2026-11-19T03:45:54.009Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1335,7 +1335,7 @@
       "company": "Mphasis",
       "title": "Chief Human Resources Officer",
       "dispatchedAt": "2026-11-19T03:46:05.136Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1346,7 +1346,7 @@
       "company": "Persistent Systems",
       "title": "Chief Executive Officer & Executive Director",
       "dispatchedAt": "2026-11-19T03:46:17.325Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1357,7 +1357,7 @@
       "company": "Persistent Systems",
       "title": "Chief People Officer",
       "dispatchedAt": "2026-11-19T03:46:32.337Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1368,7 +1368,7 @@
       "company": "Happiest Minds Technologies",
       "title": "Managing Director & Chief Financial Officer",
       "dispatchedAt": "2026-11-19T03:46:46.559Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1379,7 +1379,7 @@
       "company": "Happiest Minds Technologies",
       "title": "Senior Vice President - Talent Acquisition",
       "dispatchedAt": "2026-11-19T03:46:58.258Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1390,7 +1390,7 @@
       "company": "CGI India",
       "title": "Senior Vice President & Business Unit Leader",
       "dispatchedAt": "2026-11-19T03:47:09.295Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1401,7 +1401,7 @@
       "company": "CGI India",
       "title": "Director - Corporate Talent & HR Programs",
       "dispatchedAt": "2026-11-19T03:47:25.299Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1412,7 +1412,7 @@
       "company": "NTT DATA",
       "title": "Chief Executive Officer",
       "dispatchedAt": "2026-11-19T03:47:37.116Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1423,7 +1423,7 @@
       "company": "NTT DATA India",
       "title": "Senior Vice President - Talent Acquisition",
       "dispatchedAt": "2026-11-19T03:47:48.719Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1434,7 +1434,7 @@
       "company": "Kyndryl",
       "title": "Chairman & Chief Executive Officer",
       "dispatchedAt": "2026-11-19T03:48:00.642Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1445,7 +1445,7 @@
       "company": "Kyndryl India",
       "title": "President - Kyndryl India",
       "dispatchedAt": "2026-11-19T03:48:13.095Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1456,7 +1456,7 @@
       "company": "Kyndryl India",
       "title": "Vice President & Head of Talent Acquisition",
       "dispatchedAt": "2026-11-19T03:48:25.522Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1467,7 +1467,7 @@
       "company": "DXC Technology",
       "title": "President & Chief Executive Officer",
       "dispatchedAt": "2026-11-19T03:48:44.687Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1478,7 +1478,7 @@
       "company": "DXC Technology India",
       "title": "Managing Director - India Delivery Centre",
       "dispatchedAt": "2026-11-19T03:48:55.847Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1489,7 +1489,7 @@
       "company": "DXC Technology India",
       "title": "Vice President - Human Resources & TA Lead",
       "dispatchedAt": "2026-11-19T03:49:10.324Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1500,7 +1500,7 @@
       "company": "Capgemini India",
       "title": "Executive Vice President - Financial Services Delivery",
       "dispatchedAt": "2026-11-19T03:49:21.839Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1511,7 +1511,7 @@
       "company": "Capgemini India",
       "title": "Vice President - Talent Acquisition India",
       "dispatchedAt": "2026-11-19T03:49:32.955Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1522,7 +1522,7 @@
       "company": "Capgemini India",
       "title": "Chief Executive Officer - India",
       "dispatchedAt": "2026-11-19T03:49:44.420Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1533,7 +1533,7 @@
       "company": "Tata Consultancy Services",
       "title": "Vice President - Global Head of AI & Automation",
       "dispatchedAt": "2026-11-19T03:49:55.914Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1544,7 +1544,7 @@
       "company": "Infosys Limited",
       "title": "Vice President - Digital Workplace Services & ServiceNow",
       "dispatchedAt": "2026-11-19T03:50:06.992Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1555,7 +1555,7 @@
       "company": "Wipro Limited",
       "title": "Senior Vice President - Global Program Delivery",
       "dispatchedAt": "2026-11-19T03:52:44.824Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1566,7 +1566,7 @@
       "company": "Accenture Strategy India",
       "title": "Managing Director - Supply Chain & Operations Lead",
       "dispatchedAt": "2026-11-19T03:53:06.390Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1577,7 +1577,7 @@
       "company": "Ramco Systems",
       "title": "Chief Executive Officer & Transformation Head",
       "dispatchedAt": "2026-11-19T03:53:18.518Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1588,7 +1588,7 @@
       "company": "GreytHR",
       "title": "Co-Founder & Chief Executive Officer",
       "dispatchedAt": "2026-11-19T03:53:31.271Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1599,7 +1599,7 @@
       "company": "Info Edge India",
       "title": "Founder & Executive Vice Chairman",
       "dispatchedAt": "2026-11-19T03:53:44.420Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1610,7 +1610,7 @@
       "company": "Info Edge India",
       "title": "Managing Director & Chief Executive Officer",
       "dispatchedAt": "2026-11-19T03:53:57.068Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1621,7 +1621,7 @@
       "company": "E2E Networks",
       "title": "Managing Director & Cloud Platform Leader",
       "dispatchedAt": "2026-11-19T03:54:09.529Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1632,7 +1632,7 @@
       "company": "Wipro Enterprise",
       "title": "Senior Strategic Advisor & Transformation Partner",
       "dispatchedAt": "2026-11-19T03:54:24.010Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1643,7 +1643,7 @@
       "company": "InMobi Group",
       "title": "Founder & Chief Executive Officer",
       "dispatchedAt": "2026-11-19T03:54:39.295Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1654,7 +1654,7 @@
       "company": "Tech Mahindra",
       "title": "Chief Executive Officer & Managing Director",
       "dispatchedAt": "2026-11-19T03:55:00.310Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1665,7 +1665,7 @@
       "company": "Mastercard India",
       "title": "Vice President - Operations & Transformation Delivery",
       "dispatchedAt": "2026-11-19T03:55:15.319Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
@@ -1676,7 +1676,7 @@
       "company": "Mastercard India",
       "title": "Director - Talent Acquisition India",
       "dispatchedAt": "2026-11-19T03:55:30.104Z",
-      "daysElapsed": 13,
+      "daysElapsed": 14,
       "stage": "Follow-Up Eligible (5+ days)",
       "status": "sent",
       "followUpStatus": "Follow-Up Email 1 Due"
